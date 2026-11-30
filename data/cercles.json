@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-30T16:00:54.060Z",
+  "genere_le": "2026-11-30T17:00:52.178Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -331,8 +331,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.87582,
       "lon": 2.33128,
       "boosteuses": [
