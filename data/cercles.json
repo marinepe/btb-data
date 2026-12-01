@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-01T08:00:30.141Z",
+  "genere_le": "2026-12-01T09:01:50.966Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -193,23 +193,6 @@
       "recherches": []
     },
     {
-      "nom": "Reims",
-      "court": "Reims",
-      "titre": "Cercle de Reims",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "51",
-      "depNom": "Marne",
-      "region": "Grand Est",
-      "villes": "Reims",
-      "lieu": "Marne (51) · Reims",
-      "lat": 49.26019,
-      "lon": 4.02956,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Strasbourg",
       "court": "Strasbourg",
       "titre": "Cercle de Strasbourg",
@@ -361,23 +344,6 @@
       "recherches": []
     },
     {
-      "nom": "Clamart",
-      "court": "Clamart",
-      "titre": "Cercle de Clamart",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "92",
-      "depNom": "Hauts-de-Seine",
-      "region": "Île-de-France",
-      "villes": "Clamart",
-      "lieu": "Hauts-de-Seine (92) · Clamart",
-      "lat": 48.7999,
-      "lon": 2.26311,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Saint-Maur",
       "court": "Saint-Maur",
       "titre": "Cercle de Saint-Maur",
@@ -498,23 +464,6 @@
       "metiers": [
         "Mandataire d'assurance"
       ],
-      "recherches": []
-    },
-    {
-      "nom": "Biarritz",
-      "court": "Biarritz",
-      "titre": "Cercle de Biarritz",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "64",
-      "depNom": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "villes": "Biarritz",
-      "lieu": "Pyrénées-Atlantiques (64) · Biarritz",
-      "lat": 43.48285,
-      "lon": -1.55882,
-      "boosteuses": [],
-      "metiers": [],
       "recherches": []
     },
     {
