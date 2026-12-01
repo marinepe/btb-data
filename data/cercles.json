@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-01T12:00:22.752Z",
+  "genere_le": "2026-12-01T13:01:39.159Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -205,23 +205,6 @@
       "lieu": "Marne (51) · Reims",
       "lat": 49.26019,
       "lon": 4.02956,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Strasbourg",
-      "court": "Strasbourg",
-      "titre": "Cercle de Strasbourg",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "67",
-      "depNom": "Bas-Rhin",
-      "region": "Grand Est",
-      "villes": "Strasbourg",
-      "lieu": "Bas-Rhin (67) · Strasbourg",
-      "lat": 48.58501,
-      "lon": 7.7364,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -533,23 +516,6 @@
       "boosteuses": [
         "Sandrine"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Montpellier",
-      "court": "Montpellier",
-      "titre": "Cercle de Montpellier",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "34",
-      "depNom": "Hérault",
-      "region": "Occitanie",
-      "villes": "Montpellier",
-      "lieu": "Hérault (34) · Montpellier",
-      "lat": 43.61131,
-      "lon": 3.88994,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
