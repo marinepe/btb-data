@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-02T14:01:43.115Z",
+  "genere_le": "2026-12-02T15:02:17.881Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -176,23 +176,6 @@
       "recherches": []
     },
     {
-      "nom": "Mulhouse",
-      "court": "Mulhouse",
-      "titre": "Cercle de Mulhouse",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "68",
-      "depNom": "Haut-Rhin",
-      "region": "Grand Est",
-      "villes": "Mulhouse",
-      "lieu": "Haut-Rhin (68) · Mulhouse",
-      "lat": 47.7517,
-      "lon": 7.34367,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Reims",
       "court": "Reims",
       "titre": "Cercle de Reims",
@@ -289,8 +272,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -373,23 +356,6 @@
       "lieu": "Hauts-de-Seine (92) · Clamart",
       "lat": 48.7999,
       "lon": 2.26311,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Saint-Maur",
-      "court": "Saint-Maur",
-      "titre": "Cercle de Saint-Maur",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "94",
-      "depNom": "Val-de-Marne",
-      "region": "Île-de-France",
-      "villes": "Saint-Maur-des-Fossés",
-      "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
-      "lat": 48.80219,
-      "lon": 2.48639,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -488,8 +454,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Clermont-Dessous",
-      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -526,8 +492,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "Pamiers",
-      "lieu": "Ariège (09) · Pamiers",
+      "villes": "",
+      "lieu": "Ariège (09)",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
