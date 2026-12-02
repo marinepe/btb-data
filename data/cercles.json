@@ -1,6 +1,23 @@
 {
-  "genere_le": "2026-12-02T17:02:13.817Z",
+  "genere_le": "2026-12-02T18:01:08.973Z",
   "cercles": [
+    {
+      "nom": "Grenoble",
+      "court": "Grenoble",
+      "titre": "Cercle de Grenoble",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "38",
+      "depNom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Grenoble",
+      "lieu": "Isère (38) · Grenoble",
+      "lat": 45.19397,
+      "lon": 5.73206,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
     {
       "nom": "Lyon",
       "court": "Lyon",
@@ -569,6 +586,23 @@
       "boosteuses": [
         "Marine"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Angers",
+      "court": "Angers",
+      "titre": "Cercle d'Angers",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "49",
+      "depNom": "Maine-et-Loire",
+      "region": "Pays de la Loire",
+      "villes": "Angers",
+      "lieu": "Maine-et-Loire (49) · Angers",
+      "lat": 47.47069,
+      "lon": -0.55325,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
