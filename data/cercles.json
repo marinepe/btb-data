@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-02T13:02:30.735Z",
+  "genere_le": "2026-12-02T14:01:43.115Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -112,8 +112,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Finistère (29)",
+      "villes": "Quimper",
+      "lieu": "Finistère (29) · Quimper",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
@@ -670,6 +670,23 @@
       "lieu": "Bouches-du-Rhône (13) · Marseille",
       "lat": 43.29337,
       "lon": 5.37133,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nice",
+      "court": "Nice",
+      "titre": "Cercle de Nice",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Nice",
+      "lieu": "Alpes-Maritimes (06) · Nice",
+      "lat": 43.70304,
+      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
