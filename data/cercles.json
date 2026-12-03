@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T07:00:28.147Z",
+  "genere_le": "2026-12-03T07:35:44.349Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -323,6 +323,23 @@
       "recherches": []
     },
     {
+      "nom": "Clamart",
+      "court": "Clamart",
+      "titre": "Cercle de Clamart",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "92",
+      "depNom": "Hauts-de-Seine",
+      "region": "Île-de-France",
+      "villes": "Clamart",
+      "lieu": "Hauts-de-Seine (92) · Clamart",
+      "lat": 48.7999,
+      "lon": 2.26311,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Paris 10",
       "court": "Paris 10",
       "titre": "Cercle de Paris 10",
@@ -357,23 +374,6 @@
       "boosteuses": [
         "Apolline"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Clamart",
-      "court": "Clamart",
-      "titre": "Cercle de Clamart",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "92",
-      "depNom": "Hauts-de-Seine",
-      "region": "Île-de-France",
-      "villes": "Clamart",
-      "lieu": "Hauts-de-Seine (92) · Clamart",
-      "lat": 48.7999,
-      "lon": 2.26311,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
@@ -477,6 +477,25 @@
         "Agriculturice",
         "Société de rénovation"
       ],
+      "recherches": []
+    },
+    {
+      "nom": "Bordeaux",
+      "court": "Bordeaux",
+      "titre": "Cercle de Bordeaux",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "33",
+      "depNom": "Gironde",
+      "region": "Nouvelle-Aquitaine",
+      "villes": "Bordeaux",
+      "lieu": "Gironde (33) · Bordeaux",
+      "lat": 44.8367,
+      "lon": -0.58105,
+      "boosteuses": [
+        "Kossiwa"
+      ],
+      "metiers": [],
       "recherches": []
     },
     {
