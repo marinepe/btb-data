@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T10:01:55.572Z",
+  "genere_le": "2026-12-03T11:02:11.485Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -312,8 +312,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Carrières-sous-Poissy",
-      "lieu": "Yvelines (78) · Carrières-sous-Poissy",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.94375,
       "lon": 2.03511,
       "boosteuses": [
@@ -350,8 +350,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.87582,
       "lon": 2.33128,
       "boosteuses": [
@@ -369,30 +369,13 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Saint-Germain-en-Laye",
-      "lieu": "Yvelines (78) · Saint-Germain-en-Laye",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.8984,
       "lon": 2.09199,
       "boosteuses": [
         "Apolline"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Saint-Maur",
-      "court": "Saint-Maur",
-      "titre": "Cercle de Saint-Maur",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "94",
-      "depNom": "Val-de-Marne",
-      "region": "Île-de-France",
-      "villes": "Saint-Maur-des-Fossés",
-      "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
-      "lat": 48.80219,
-      "lon": 2.48639,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
@@ -558,23 +541,6 @@
       "recherches": []
     },
     {
-      "nom": "Montpellier",
-      "court": "Montpellier",
-      "titre": "Cercle de Montpellier",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "34",
-      "depNom": "Hérault",
-      "region": "Occitanie",
-      "villes": "Montpellier",
-      "lieu": "Hérault (34) · Montpellier",
-      "lat": 43.61131,
-      "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Toulouse",
       "court": "Toulouse",
       "titre": "Cercle de Toulouse",
@@ -691,23 +657,6 @@
       "lieu": "Bouches-du-Rhône (13) · Marseille",
       "lat": 43.29337,
       "lon": 5.37133,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Nice",
-      "court": "Nice",
-      "titre": "Cercle de Nice",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Nice",
-      "lieu": "Alpes-Maritimes (06) · Nice",
-      "lat": 43.70304,
-      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
