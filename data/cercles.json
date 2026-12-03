@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T07:35:44.349Z",
+  "genere_le": "2026-12-03T08:00:36.527Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -335,7 +335,9 @@
       "lieu": "Hauts-de-Seine (92) · Clamart",
       "lat": 48.7999,
       "lon": 2.26311,
-      "boosteuses": [],
+      "boosteuses": [
+        "Virginie"
+      ],
       "metiers": [],
       "recherches": []
     },
