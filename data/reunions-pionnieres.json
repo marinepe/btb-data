@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T05:00:10.931Z",
+  "genere_le": "2026-12-03T11:00:11.838Z",
   "reunions": [
     {
       "debut": "2026-12-10T09:30:00.000Z",
@@ -63,12 +63,6 @@
     }
   ],
   "invitees": [
-    {
-      "debut": "2026-12-03T10:30:00.000Z",
-      "fin": "2026-12-03T12:00:00.000Z",
-      "lien": "https://www.bougetaboite.com/c/bouge-up-cercles/bouge-up-meaux-a88ac7",
-      "cercle": "Meaux"
-    },
     {
       "debut": "2026-12-08T11:30:00.000Z",
       "fin": "2026-12-08T13:00:00.000Z",
@@ -134,6 +128,12 @@
       "fin": "2027-02-25T12:00:00.000Z",
       "lien": "https://www.bougetaboite.com/c/bouge-up-cercles/bouge-up-meaux-106133",
       "cercle": "Meaux"
+    },
+    {
+      "debut": "2027-03-08T10:00:00.000Z",
+      "fin": "2027-03-08T11:30:00.000Z",
+      "lien": "https://www.bougetaboite.com/c/bouge-up-cercles/bouge-up-invitees-927c10",
+      "cercle": "Quimper Invitées"
     }
   ]
 }
