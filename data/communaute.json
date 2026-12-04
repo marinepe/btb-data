@@ -1,10 +1,10 @@
 {
-  "genere_le": "2026-12-04T11:01:01.282Z",
+  "genere_le": "2026-12-04T17:01:02.538Z",
   "semaine": {
     "publications": 8,
-    "commentaires": 19,
-    "membres_actives": 19,
-    "reactions": 10,
+    "commentaires": 18,
+    "membres_actives": 18,
+    "reactions": 13,
     "espaces_actifs": [
       "Rencontres",
       "Coup de Boost",
@@ -13,18 +13,18 @@
   },
   "mois": {
     "publications": 47,
-    "commentaires": 111,
+    "commentaires": 108,
     "membres_actives": 41,
-    "reactions": 230,
+    "reactions": 235,
     "espaces_actifs": [
       "Coup de Boost",
       "Vie du réseau",
       "Présentations"
     ]
   },
-  "membres_total": 608,
-  "contacts_total": 608,
+  "membres_total": 610,
+  "contacts_total": 610,
   "publications_total": 403,
   "commentaires_total": 936,
-  "evenements_a_venir_30j": 24
+  "evenements_a_venir_30j": 23
 }
