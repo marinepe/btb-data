@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-06T05:01:03.909Z",
+  "genere_le": "2026-12-06T11:01:02.120Z",
   "semaine": {
     "publications": 8,
     "commentaires": 17,
@@ -12,14 +12,14 @@
     ]
   },
   "mois": {
-    "publications": 47,
-    "commentaires": 108,
+    "publications": 45,
+    "commentaires": 102,
     "membres_actives": 41,
-    "reactions": 230,
+    "reactions": 200,
     "espaces_actifs": [
       "Coup de Boost",
       "Vie du réseau",
-      "Présentations"
+      "La boutique"
     ]
   },
   "membres_total": 611,
