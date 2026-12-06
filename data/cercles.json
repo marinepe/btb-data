@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-06T06:00:38.686Z",
+  "genere_le": "2026-12-06T07:00:26.881Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -662,6 +662,25 @@
       "recherches": []
     },
     {
+      "nom": "Marseille",
+      "court": "Marseille",
+      "titre": "Cercle de Marseille",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "13",
+      "depNom": "Bouches-du-Rhône",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Marseille",
+      "lieu": "Bouches-du-Rhône (13) · Marseille",
+      "lat": 43.29337,
+      "lon": 5.37133,
+      "boosteuses": [
+        "Mireille"
+      ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Cannes",
       "court": "Cannes",
       "titre": "Cercle de Cannes",
@@ -674,23 +693,6 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Marseille",
-      "court": "Marseille",
-      "titre": "Cercle de Marseille",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "13",
-      "depNom": "Bouches-du-Rhône",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Marseille",
-      "lieu": "Bouches-du-Rhône (13) · Marseille",
-      "lat": 43.29337,
-      "lon": 5.37133,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
