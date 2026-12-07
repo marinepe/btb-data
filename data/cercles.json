@@ -1,23 +1,6 @@
 {
-  "genere_le": "2026-12-07T13:01:34.170Z",
+  "genere_le": "2026-12-07T14:03:14.555Z",
   "cercles": [
-    {
-      "nom": "Grenoble",
-      "court": "Grenoble",
-      "titre": "Cercle de Grenoble",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "38",
-      "depNom": "Isère",
-      "region": "Auvergne-Rhône-Alpes",
-      "villes": "Grenoble",
-      "lieu": "Isère (38) · Grenoble",
-      "lat": 45.19397,
-      "lon": 5.73206,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
     {
       "nom": "Lyon",
       "court": "Lyon",
@@ -205,23 +188,6 @@
       "lieu": "Marne (51) · Reims",
       "lat": 49.26019,
       "lon": 4.02956,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Strasbourg",
-      "court": "Strasbourg",
-      "titre": "Cercle de Strasbourg",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "67",
-      "depNom": "Bas-Rhin",
-      "region": "Grand Est",
-      "villes": "Strasbourg",
-      "lieu": "Bas-Rhin (67) · Strasbourg",
-      "lat": 48.58501,
-      "lon": 7.7364,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -558,23 +524,6 @@
       "recherches": []
     },
     {
-      "nom": "Montpellier",
-      "court": "Montpellier",
-      "titre": "Cercle de Montpellier",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "34",
-      "depNom": "Hérault",
-      "region": "Occitanie",
-      "villes": "Montpellier",
-      "lieu": "Hérault (34) · Montpellier",
-      "lat": 43.61131,
-      "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Toulouse",
       "court": "Toulouse",
       "titre": "Cercle de Toulouse",
@@ -607,23 +556,6 @@
       "boosteuses": [
         "Marine"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Angers",
-      "court": "Angers",
-      "titre": "Cercle d'Angers",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "49",
-      "depNom": "Maine-et-Loire",
-      "region": "Pays de la Loire",
-      "villes": "Angers",
-      "lieu": "Maine-et-Loire (49) · Angers",
-      "lat": 47.47069,
-      "lon": -0.55325,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
@@ -677,6 +609,23 @@
       "boosteuses": [
         "Mireille"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Cannes",
+      "court": "Cannes",
+      "titre": "Cercle de Cannes",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Cannes",
+      "lieu": "Alpes-Maritimes (06) · Cannes",
+      "lat": 43.55332,
+      "lon": 7.01363,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
