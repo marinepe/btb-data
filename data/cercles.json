@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-07T16:02:00.074Z",
+  "genere_le": "2026-12-07T17:00:28.311Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -31,6 +31,23 @@
       "lieu": "Rhône (69) · Lyon",
       "lat": 45.75917,
       "lon": 4.82965,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Roanne",
+      "court": "Roanne",
+      "titre": "Cercle de Roanne",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "42",
+      "depNom": "Loire",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Roanne",
+      "lieu": "Loire (42) · Roanne",
+      "lat": 46.03531,
+      "lon": 4.07251,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -95,8 +112,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Finistère (29)",
+      "villes": "Quimper",
+      "lieu": "Finistère (29) · Quimper",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
