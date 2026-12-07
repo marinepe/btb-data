@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-07T15:02:03.758Z",
+  "genere_le": "2026-12-07T16:02:00.074Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -31,23 +31,6 @@
       "lieu": "Rhône (69) · Lyon",
       "lat": 45.75917,
       "lon": 4.82965,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Roanne",
-      "court": "Roanne",
-      "titre": "Cercle de Roanne",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "42",
-      "depNom": "Loire",
-      "region": "Auvergne-Rhône-Alpes",
-      "villes": "Roanne",
-      "lieu": "Loire (42) · Roanne",
-      "lat": 46.03531,
-      "lon": 4.07251,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -112,8 +95,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "Quimper",
-      "lieu": "Finistère (29) · Quimper",
+      "villes": "",
+      "lieu": "Finistère (29)",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
@@ -171,6 +154,23 @@
       "lieu": "Morbihan (56) · Vannes",
       "lat": 47.65834,
       "lon": -2.75985,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Mulhouse",
+      "court": "Mulhouse",
+      "titre": "Cercle de Mulhouse",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "68",
+      "depNom": "Haut-Rhin",
+      "region": "Grand Est",
+      "villes": "Mulhouse",
+      "lieu": "Haut-Rhin (68) · Mulhouse",
+      "lat": 47.7517,
+      "lon": 7.34367,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -295,8 +295,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Yvelines (78)",
+      "villes": "Carrières-sous-Poissy",
+      "lieu": "Yvelines (78) · Carrières-sous-Poissy",
       "lat": 48.94375,
       "lon": 2.03511,
       "boosteuses": [
@@ -392,6 +392,23 @@
       "lieu": "Yvelines (78) · Versailles",
       "lat": 48.80195,
       "lon": 2.13108,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Rouen",
+      "court": "Rouen",
+      "titre": "Cercle de Rouen",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "76",
+      "depNom": "Seine-Maritime",
+      "region": "Normandie",
+      "villes": "Rouen",
+      "lieu": "Seine-Maritime (76) · Rouen",
+      "lat": 49.44014,
+      "lon": 1.0894,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
