@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-07T06:00:33.603Z",
+  "genere_le": "2026-12-07T07:02:22.025Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -289,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -439,8 +439,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Agen",
-      "lieu": "Lot-et-Garonne (47) · Agen",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.20147,
       "lon": 0.61419,
       "boosteuses": [
