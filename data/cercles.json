@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-07T08:01:09.173Z",
+  "genere_le": "2026-12-07T09:02:15.277Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -369,8 +369,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Saint-Germain-en-Laye",
-      "lieu": "Yvelines (78) · Saint-Germain-en-Laye",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.8984,
       "lon": 2.09199,
       "boosteuses": [
@@ -392,23 +392,6 @@
       "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
       "lat": 48.80219,
       "lon": 2.48639,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Versailles",
-      "court": "Versailles",
-      "titre": "Cercle de Versailles",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "78",
-      "depNom": "Yvelines",
-      "region": "Île-de-France",
-      "villes": "Versailles",
-      "lieu": "Yvelines (78) · Versailles",
-      "lat": 48.80195,
-      "lon": 2.13108,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -570,23 +553,6 @@
       "lieu": "Hérault (34) · Montpellier",
       "lat": 43.61131,
       "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Toulouse",
-      "court": "Toulouse",
-      "titre": "Cercle de Toulouse",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "31",
-      "depNom": "Haute-Garonne",
-      "region": "Occitanie",
-      "villes": "Toulouse",
-      "lieu": "Haute-Garonne (31) · Toulouse",
-      "lat": 43.60579,
-      "lon": 1.44863,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
