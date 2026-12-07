@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-07T18:01:45.616Z",
+  "genere_le": "2026-12-07T19:00:55.378Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -331,8 +331,8 @@
       "dep": "92",
       "depNom": "Hauts-de-Seine",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Hauts-de-Seine (92)",
+      "villes": "Clamart",
+      "lieu": "Hauts-de-Seine (92) · Clamart",
       "lat": 48.7999,
       "lon": 2.26311,
       "boosteuses": [
@@ -509,8 +509,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -640,6 +640,23 @@
       "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nantes",
+      "court": "Nantes",
+      "titre": "Cercle de Nantes",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "44",
+      "depNom": "Loire-Atlantique",
+      "region": "Pays de la Loire",
+      "villes": "Nantes",
+      "lieu": "Loire-Atlantique (44) · Nantes",
+      "lat": 47.21811,
+      "lon": -1.55302,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
