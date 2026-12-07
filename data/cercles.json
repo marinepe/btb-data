@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-07T12:00:44.501Z",
+  "genere_le": "2026-12-07T13:01:34.170Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -677,23 +677,6 @@
       "boosteuses": [
         "Mireille"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Cannes",
-      "court": "Cannes",
-      "titre": "Cercle de Cannes",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Cannes",
-      "lieu": "Alpes-Maritimes (06) · Cannes",
-      "lat": 43.55332,
-      "lon": 7.01363,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
