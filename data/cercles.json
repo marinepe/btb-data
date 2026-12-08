@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T10:02:55.407Z",
+  "genere_le": "2026-12-08T11:02:08.020Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -138,6 +138,23 @@
       "boosteuses": [
         "Marie"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Saint-Brieuc",
+      "court": "Saint-Brieuc",
+      "titre": "Cercle de Saint-Brieuc",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "22",
+      "depNom": "Côtes-d'Armor",
+      "region": "Bretagne",
+      "villes": "Saint-Brieuc",
+      "lieu": "Côtes-d'Armor (22) · Saint-Brieuc",
+      "lat": 48.51572,
+      "lon": -2.7639,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
@@ -297,8 +314,8 @@
       "dep": "92",
       "depNom": "Hauts-de-Seine",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Hauts-de-Seine (92)",
+      "villes": "Clamart",
+      "lieu": "Hauts-de-Seine (92) · Clamart",
       "lat": 48.7999,
       "lon": 2.26311,
       "boosteuses": [
@@ -375,6 +392,23 @@
       "lieu": "Yvelines (78) · Versailles",
       "lat": 48.80195,
       "lon": 2.13108,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Rouen",
+      "court": "Rouen",
+      "titre": "Cercle de Rouen",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "76",
+      "depNom": "Seine-Maritime",
+      "region": "Normandie",
+      "villes": "Rouen",
+      "lieu": "Seine-Maritime (76) · Rouen",
+      "lat": 49.44014,
+      "lon": 1.0894,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -519,23 +553,6 @@
       "lieu": "Hérault (34) · Montpellier",
       "lat": 43.61131,
       "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Toulouse",
-      "court": "Toulouse",
-      "titre": "Cercle de Toulouse",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "31",
-      "depNom": "Haute-Garonne",
-      "region": "Occitanie",
-      "villes": "Toulouse",
-      "lieu": "Haute-Garonne (31) · Toulouse",
-      "lat": 43.60579,
-      "lon": 1.44863,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
