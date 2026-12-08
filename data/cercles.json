@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T11:02:08.020Z",
+  "genere_le": "2026-12-08T12:01:34.563Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -48,23 +48,6 @@
       "lieu": "Loire (42) · Roanne",
       "lat": 46.03531,
       "lon": 4.07251,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Saint-Etienne",
-      "court": "Saint-Etienne",
-      "titre": "Cercle de Saint-Etienne",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "42",
-      "depNom": "Loire",
-      "region": "Auvergne-Rhône-Alpes",
-      "villes": "Saint-Étienne",
-      "lieu": "Loire (42) · Saint-Étienne",
-      "lat": 45.43987,
-      "lon": 4.39527,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -188,6 +171,23 @@
       "lieu": "Haut-Rhin (68) · Mulhouse",
       "lat": 47.7517,
       "lon": 7.34367,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Reims",
+      "court": "Reims",
+      "titre": "Cercle de Reims",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "51",
+      "depNom": "Marne",
+      "region": "Grand Est",
+      "villes": "Reims",
+      "lieu": "Marne (51) · Reims",
+      "lat": 49.26019,
+      "lon": 4.02956,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
