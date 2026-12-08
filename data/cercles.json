@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T08:00:39.799Z",
+  "genere_le": "2026-12-08T09:02:00.298Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -118,25 +118,6 @@
       "lon": -4.10792,
       "boosteuses": [
         "Gaëlle"
-      ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Morlaix",
-      "court": "Morlaix",
-      "titre": "Cercle de Morlaix",
-      "format": "presentiel",
-      "statut": "lancement",
-      "dep": "29",
-      "depNom": "Finistère",
-      "region": "Bretagne",
-      "villes": "Morlaix",
-      "lieu": "Finistère (29) · Morlaix",
-      "lat": 48.57707,
-      "lon": -3.82621,
-      "boosteuses": [
-        "Marie"
       ],
       "metiers": [],
       "recherches": []
@@ -554,23 +535,6 @@
       "boosteuses": [
         "Sandrine"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Montpellier",
-      "court": "Montpellier",
-      "titre": "Cercle de Montpellier",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "34",
-      "depNom": "Hérault",
-      "region": "Occitanie",
-      "villes": "Montpellier",
-      "lieu": "Hérault (34) · Montpellier",
-      "lat": 43.61131,
-      "lon": 3.88994,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
