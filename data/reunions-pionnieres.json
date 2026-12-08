@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T11:00:12.002Z",
+  "genere_le": "2026-12-08T14:00:10.796Z",
   "reunions": [
     {
       "debut": "2026-12-10T09:30:00.000Z",
@@ -72,10 +72,6 @@
   ],
   "boostups": [
     {
-      "debut": "2026-12-08T12:00:00.000Z",
-      "fin": "2026-12-08T13:30:00.000Z"
-    },
-    {
       "debut": "2027-01-11T12:00:00.000Z",
       "fin": "2027-01-11T13:00:00.000Z"
     },
@@ -102,6 +98,10 @@
     {
       "debut": "2027-03-08T12:00:00.000Z",
       "fin": "2027-03-08T13:00:00.000Z"
+    },
+    {
+      "debut": "2027-03-15T12:00:00.000Z",
+      "fin": "2027-03-15T13:00:00.000Z"
     }
   ],
   "experiences": [
@@ -137,12 +137,6 @@
     }
   ],
   "invitees": [
-    {
-      "debut": "2026-12-08T11:30:00.000Z",
-      "fin": "2026-12-08T13:00:00.000Z",
-      "lien": "https://www.bougetaboite.com/c/bouge-up-cercles/bouge-up-paris-b229eb-97c4da",
-      "cercle": "Paris 17"
-    },
     {
       "debut": "2026-12-17T10:30:00.000Z",
       "fin": "2026-12-17T12:00:00.000Z",
@@ -208,6 +202,12 @@
       "fin": "2027-03-11T12:00:00.000Z",
       "lien": "https://www.bougetaboite.com/c/bouge-up-cercles/bouge-up-meaux-13a596",
       "cercle": "Meaux"
+    },
+    {
+      "debut": "2027-03-22T10:00:00.000Z",
+      "fin": "2027-03-22T11:30:00.000Z",
+      "lien": "https://www.bougetaboite.com/c/bouge-up-cercles/bouge-up-invitees-79e25b",
+      "cercle": "Quimper Invitées"
     }
   ]
 }
