@@ -1,8 +1,8 @@
 {
-  "genere_le": "2026-12-08T05:01:02.250Z",
+  "genere_le": "2026-12-08T11:01:00.955Z",
   "semaine": {
     "publications": 8,
-    "commentaires": 16,
+    "commentaires": 15,
     "membres_actives": 16,
     "reactions": 16,
     "espaces_actifs": [
@@ -22,9 +22,9 @@
       "La boutique"
     ]
   },
-  "membres_total": 620,
-  "contacts_total": 620,
+  "membres_total": 626,
+  "contacts_total": 626,
   "publications_total": 405,
   "commentaires_total": 942,
-  "evenements_a_venir_30j": 21
+  "evenements_a_venir_30j": 20
 }
