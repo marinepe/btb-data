@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T09:02:00.298Z",
+  "genere_le": "2026-12-08T10:02:55.407Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -123,19 +123,21 @@
       "recherches": []
     },
     {
-      "nom": "Saint-Brieuc",
-      "court": "Saint-Brieuc",
-      "titre": "Cercle de Saint-Brieuc",
+      "nom": "Morlaix",
+      "court": "Morlaix",
+      "titre": "Cercle de Morlaix",
       "format": "presentiel",
-      "statut": "devenir",
-      "dep": "22",
-      "depNom": "Côtes-d'Armor",
+      "statut": "lancement",
+      "dep": "29",
+      "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "Saint-Brieuc",
-      "lieu": "Côtes-d'Armor (22) · Saint-Brieuc",
-      "lat": 48.51572,
-      "lon": -2.7639,
-      "boosteuses": [],
+      "villes": "Morlaix",
+      "lieu": "Finistère (29) · Morlaix",
+      "lat": 48.57707,
+      "lon": -3.82621,
+      "boosteuses": [
+        "Marie"
+      ],
       "metiers": [],
       "recherches": []
     },
@@ -169,23 +171,6 @@
       "lieu": "Haut-Rhin (68) · Mulhouse",
       "lat": 47.7517,
       "lon": 7.34367,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Reims",
-      "court": "Reims",
-      "titre": "Cercle de Reims",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "51",
-      "depNom": "Marne",
-      "region": "Grand Est",
-      "villes": "Reims",
-      "lieu": "Marne (51) · Reims",
-      "lat": 49.26019,
-      "lon": 4.02956,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -312,8 +297,8 @@
       "dep": "92",
       "depNom": "Hauts-de-Seine",
       "region": "Île-de-France",
-      "villes": "Clamart",
-      "lieu": "Hauts-de-Seine (92) · Clamart",
+      "villes": "",
+      "lieu": "Hauts-de-Seine (92)",
       "lat": 48.7999,
       "lon": 2.26311,
       "boosteuses": [
@@ -390,23 +375,6 @@
       "lieu": "Yvelines (78) · Versailles",
       "lat": 48.80195,
       "lon": 2.13108,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Rouen",
-      "court": "Rouen",
-      "titre": "Cercle de Rouen",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "76",
-      "depNom": "Seine-Maritime",
-      "region": "Normandie",
-      "villes": "Rouen",
-      "lieu": "Seine-Maritime (76) · Rouen",
-      "lat": 49.44014,
-      "lon": 1.0894,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -535,6 +503,23 @@
       "boosteuses": [
         "Sandrine"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Montpellier",
+      "court": "Montpellier",
+      "titre": "Cercle de Montpellier",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "34",
+      "depNom": "Hérault",
+      "region": "Occitanie",
+      "villes": "Montpellier",
+      "lieu": "Hérault (34) · Montpellier",
+      "lat": 43.61131,
+      "lon": 3.88994,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
