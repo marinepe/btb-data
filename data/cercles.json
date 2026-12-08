@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T15:02:05.726Z",
+  "genere_le": "2026-12-08T16:02:02.920Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -397,18 +397,18 @@
       "recherches": []
     },
     {
-      "nom": "Versailles",
-      "court": "Versailles",
-      "titre": "Cercle de Versailles",
+      "nom": "Rouen",
+      "court": "Rouen",
+      "titre": "Cercle de Rouen",
       "format": "presentiel",
       "statut": "devenir",
-      "dep": "78",
-      "depNom": "Yvelines",
-      "region": "Île-de-France",
-      "villes": "Versailles",
-      "lieu": "Yvelines (78) · Versailles",
-      "lat": 48.80195,
-      "lon": 2.13108,
+      "dep": "76",
+      "depNom": "Seine-Maritime",
+      "region": "Normandie",
+      "villes": "Rouen",
+      "lieu": "Seine-Maritime (76) · Rouen",
+      "lat": 49.44014,
+      "lon": 1.0894,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -492,8 +492,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -502,23 +502,6 @@
       "metiers": [
         "Mandataire d'assurance"
       ],
-      "recherches": []
-    },
-    {
-      "nom": "Biarritz",
-      "court": "Biarritz",
-      "titre": "Cercle de Biarritz",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "64",
-      "depNom": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "villes": "Biarritz",
-      "lieu": "Pyrénées-Atlantiques (64) · Biarritz",
-      "lat": 43.48285,
-      "lon": -1.55882,
-      "boosteuses": [],
-      "metiers": [],
       "recherches": []
     },
     {
