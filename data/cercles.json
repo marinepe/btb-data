@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T17:01:32.290Z",
+  "genere_le": "2026-12-08T18:00:32.248Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -118,6 +118,25 @@
       "lon": -4.10792,
       "boosteuses": [
         "Gaëlle"
+      ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Morlaix",
+      "court": "Morlaix",
+      "titre": "Cercle de Morlaix",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "29",
+      "depNom": "Finistère",
+      "region": "Bretagne",
+      "villes": "Morlaix",
+      "lieu": "Finistère (29) · Morlaix",
+      "lat": 48.57707,
+      "lon": -3.82621,
+      "boosteuses": [
+        "Marie"
       ],
       "metiers": [],
       "recherches": []
