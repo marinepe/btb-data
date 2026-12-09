@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T11:02:23.192Z",
+  "genere_le": "2026-12-09T12:00:42.809Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -118,6 +118,25 @@
       "lon": -4.10792,
       "boosteuses": [
         "Gaëlle"
+      ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Morlaix",
+      "court": "Morlaix",
+      "titre": "Cercle de Morlaix",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "29",
+      "depNom": "Finistère",
+      "region": "Bretagne",
+      "villes": "Morlaix",
+      "lieu": "Finistère (29) · Morlaix",
+      "lat": 48.57707,
+      "lon": -3.82621,
+      "boosteuses": [
+        "Marie"
       ],
       "metiers": [],
       "recherches": []
@@ -490,8 +509,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -674,6 +693,23 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nice",
+      "court": "Nice",
+      "titre": "Cercle de Nice",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Nice",
+      "lieu": "Alpes-Maritimes (06) · Nice",
+      "lat": 43.70304,
+      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
