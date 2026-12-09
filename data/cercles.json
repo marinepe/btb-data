@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T08:00:52.585Z",
+  "genere_le": "2026-12-09T09:01:42.231Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -112,8 +112,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "Quimper",
-      "lieu": "Finistère (29) · Quimper",
+      "villes": "",
+      "lieu": "Finistère (29)",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
