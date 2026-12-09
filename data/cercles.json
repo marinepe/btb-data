@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T22:01:27.679Z",
+  "genere_le": "2026-12-09T23:00:15.454Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -48,6 +48,23 @@
       "lieu": "Loire (42) · Roanne",
       "lat": 46.03531,
       "lon": 4.07251,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Saint-Etienne",
+      "court": "Saint-Etienne",
+      "titre": "Cercle de Saint-Etienne",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "42",
+      "depNom": "Loire",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Saint-Étienne",
+      "lieu": "Loire (42) · Saint-Étienne",
+      "lat": 45.43987,
+      "lon": 4.39527,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
