@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T04:01:11.728Z",
+  "genere_le": "2026-12-09T05:00:16.377Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -640,6 +640,23 @@
       "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nantes",
+      "court": "Nantes",
+      "titre": "Cercle de Nantes",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "44",
+      "depNom": "Loire-Atlantique",
+      "region": "Pays de la Loire",
+      "villes": "Nantes",
+      "lieu": "Loire-Atlantique (44) · Nantes",
+      "lat": 47.21811,
+      "lon": -1.55302,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
