@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T09:01:42.231Z",
+  "genere_le": "2026-12-09T10:02:41.271Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -112,31 +112,12 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Finistère (29)",
+      "villes": "Quimper",
+      "lieu": "Finistère (29) · Quimper",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
         "Gaëlle"
-      ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Morlaix",
-      "court": "Morlaix",
-      "titre": "Cercle de Morlaix",
-      "format": "presentiel",
-      "statut": "lancement",
-      "dep": "29",
-      "depNom": "Finistère",
-      "region": "Bretagne",
-      "villes": "Morlaix",
-      "lieu": "Finistère (29) · Morlaix",
-      "lat": 48.57707,
-      "lon": -3.82621,
-      "boosteuses": [
-        "Marie"
       ],
       "metiers": [],
       "recherches": []
@@ -312,8 +293,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Carrières-sous-Poissy",
-      "lieu": "Yvelines (78) · Carrières-sous-Poissy",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.94375,
       "lon": 2.03511,
       "boosteuses": [
@@ -392,23 +373,6 @@
       "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
       "lat": 48.80219,
       "lon": 2.48639,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Versailles",
-      "court": "Versailles",
-      "titre": "Cercle de Versailles",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "78",
-      "depNom": "Yvelines",
-      "region": "Île-de-France",
-      "villes": "Versailles",
-      "lieu": "Yvelines (78) · Versailles",
-      "lat": 48.80195,
-      "lon": 2.13108,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -509,8 +473,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Clermont-Dessous",
-      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -570,23 +534,6 @@
       "lieu": "Hérault (34) · Montpellier",
       "lat": 43.61131,
       "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Toulouse",
-      "court": "Toulouse",
-      "titre": "Cercle de Toulouse",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "31",
-      "depNom": "Haute-Garonne",
-      "region": "Occitanie",
-      "villes": "Toulouse",
-      "lieu": "Haute-Garonne (31) · Toulouse",
-      "lat": 43.60579,
-      "lon": 1.44863,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -677,23 +624,6 @@
       "boosteuses": [
         "Mireille"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Cannes",
-      "court": "Cannes",
-      "titre": "Cercle de Cannes",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Cannes",
-      "lieu": "Alpes-Maritimes (06) · Cannes",
-      "lat": 43.55332,
-      "lon": 7.01363,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
