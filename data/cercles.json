@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T10:02:41.271Z",
+  "genere_le": "2026-12-09T11:02:23.192Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -293,8 +293,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Yvelines (78)",
+      "villes": "Carrières-sous-Poissy",
+      "lieu": "Yvelines (78) · Carrières-sous-Poissy",
       "lat": 48.94375,
       "lon": 2.03511,
       "boosteuses": [
@@ -373,6 +373,23 @@
       "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
       "lat": 48.80219,
       "lon": 2.48639,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Versailles",
+      "court": "Versailles",
+      "titre": "Cercle de Versailles",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "78",
+      "depNom": "Yvelines",
+      "region": "Île-de-France",
+      "villes": "Versailles",
+      "lieu": "Yvelines (78) · Versailles",
+      "lat": 48.80195,
+      "lon": 2.13108,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -539,6 +556,23 @@
       "recherches": []
     },
     {
+      "nom": "Toulouse",
+      "court": "Toulouse",
+      "titre": "Cercle de Toulouse",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "31",
+      "depNom": "Haute-Garonne",
+      "region": "Occitanie",
+      "villes": "Toulouse",
+      "lieu": "Haute-Garonne (31) · Toulouse",
+      "lat": 43.60579,
+      "lon": 1.44863,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Ancenis",
       "court": "Ancenis",
       "titre": "Cercle d'Ancenis",
@@ -628,18 +662,18 @@
       "recherches": []
     },
     {
-      "nom": "Nice",
-      "court": "Nice",
-      "titre": "Cercle de Nice",
+      "nom": "Cannes",
+      "court": "Cannes",
+      "titre": "Cercle de Cannes",
       "format": "presentiel",
       "statut": "devenir",
       "dep": "06",
       "depNom": "Alpes-Maritimes",
       "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Nice",
-      "lieu": "Alpes-Maritimes (06) · Nice",
-      "lat": 43.70304,
-      "lon": 7.27906,
+      "villes": "Cannes",
+      "lieu": "Alpes-Maritimes (06) · Cannes",
+      "lat": 43.55332,
+      "lon": 7.01363,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
