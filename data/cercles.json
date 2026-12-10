@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-10T17:01:11.134Z",
+  "genere_le": "2026-12-10T18:01:39.078Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -547,8 +547,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "Pamiers",
-      "lieu": "Ariège (09) · Pamiers",
+      "villes": "",
+      "lieu": "Ariège (09)",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
@@ -677,23 +677,6 @@
       "boosteuses": [
         "Mireille"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Cannes",
-      "court": "Cannes",
-      "titre": "Cercle de Cannes",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Cannes",
-      "lieu": "Alpes-Maritimes (06) · Cannes",
-      "lat": 43.55332,
-      "lon": 7.01363,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
