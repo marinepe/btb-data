@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-10T14:01:44.425Z",
+  "genere_le": "2026-12-10T15:03:06.941Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -380,23 +380,6 @@
       "recherches": []
     },
     {
-      "nom": "Saint-Maur",
-      "court": "Saint-Maur",
-      "titre": "Cercle de Saint-Maur",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "94",
-      "depNom": "Val-de-Marne",
-      "region": "Île-de-France",
-      "villes": "Saint-Maur-des-Fossés",
-      "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
-      "lat": 48.80219,
-      "lon": 2.48639,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Versailles",
       "court": "Versailles",
       "titre": "Cercle de Versailles",
@@ -547,8 +530,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "",
-      "lieu": "Ariège (09)",
+      "villes": "Pamiers",
+      "lieu": "Ariège (09) · Pamiers",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
@@ -693,23 +676,6 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Nice",
-      "court": "Nice",
-      "titre": "Cercle de Nice",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Nice",
-      "lieu": "Alpes-Maritimes (06) · Nice",
-      "lat": 43.70304,
-      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
