@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-10T16:01:52.031Z",
+  "genere_le": "2026-12-10T17:01:11.134Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -142,6 +142,23 @@
       "recherches": []
     },
     {
+      "nom": "Saint-Brieuc",
+      "court": "Saint-Brieuc",
+      "titre": "Cercle de Saint-Brieuc",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "22",
+      "depNom": "Côtes-d'Armor",
+      "region": "Bretagne",
+      "villes": "Saint-Brieuc",
+      "lieu": "Côtes-d'Armor (22) · Saint-Brieuc",
+      "lat": 48.51572,
+      "lon": -2.7639,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Vannes",
       "court": "Vannes",
       "titre": "Cercle de Vannes",
@@ -154,6 +171,23 @@
       "lieu": "Morbihan (56) · Vannes",
       "lat": 47.65834,
       "lon": -2.75985,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Mulhouse",
+      "court": "Mulhouse",
+      "titre": "Cercle de Mulhouse",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "68",
+      "depNom": "Haut-Rhin",
+      "region": "Grand Est",
+      "villes": "Mulhouse",
+      "lieu": "Haut-Rhin (68) · Mulhouse",
+      "lat": 47.7517,
+      "lon": 7.34367,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
