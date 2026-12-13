@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-13T17:01:02.047Z",
+  "genere_le": "2026-12-13T23:01:02.885Z",
   "semaine": {
     "publications": 6,
     "commentaires": 11,
@@ -12,18 +12,18 @@
     ]
   },
   "mois": {
-    "publications": 38,
-    "commentaires": 92,
+    "publications": 37,
+    "commentaires": 91,
     "membres_actives": 35,
-    "reactions": 161,
+    "reactions": 158,
     "espaces_actifs": [
       "Coup de Boost",
       "Vie du réseau",
       "Duos"
     ]
   },
-  "membres_total": 632,
-  "contacts_total": 632,
+  "membres_total": 633,
+  "contacts_total": 633,
   "publications_total": 410,
   "commentaires_total": 948,
   "evenements_a_venir_30j": 18
