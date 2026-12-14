@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-14T13:01:27.665Z",
+  "genere_le": "2026-12-14T14:01:23.435Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -380,23 +380,6 @@
       "recherches": []
     },
     {
-      "nom": "Saint-Maur",
-      "court": "Saint-Maur",
-      "titre": "Cercle de Saint-Maur",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "94",
-      "depNom": "Val-de-Marne",
-      "region": "Île-de-France",
-      "villes": "Saint-Maur-des-Fossés",
-      "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
-      "lat": 48.80219,
-      "lon": 2.48639,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Versailles",
       "court": "Versailles",
       "titre": "Cercle de Versailles",
@@ -522,23 +505,6 @@
       "recherches": []
     },
     {
-      "nom": "Biarritz",
-      "court": "Biarritz",
-      "titre": "Cercle de Biarritz",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "64",
-      "depNom": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "villes": "Biarritz",
-      "lieu": "Pyrénées-Atlantiques (64) · Biarritz",
-      "lat": 43.48285,
-      "lon": -1.55882,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Pamiers",
       "court": "Pamiers",
       "titre": "Cercle de Pamiers",
@@ -645,6 +611,23 @@
       "recherches": []
     },
     {
+      "nom": "Nantes",
+      "court": "Nantes",
+      "titre": "Cercle de Nantes",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "44",
+      "depNom": "Loire-Atlantique",
+      "region": "Pays de la Loire",
+      "villes": "Nantes",
+      "lieu": "Loire-Atlantique (44) · Nantes",
+      "lat": 47.21811,
+      "lon": -1.55302,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Marseille",
       "court": "Marseille",
       "titre": "Cercle de Marseille",
@@ -693,6 +676,23 @@
       "lieu": "Alpes-Maritimes (06) · Nice",
       "lat": 43.70304,
       "lon": 7.27906,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Toulon",
+      "court": "Toulon",
+      "titre": "Cercle de Toulon",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "83",
+      "depNom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Toulon",
+      "lieu": "Var (83) · Toulon",
+      "lat": 43.12543,
+      "lon": 5.92988,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
