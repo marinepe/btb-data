@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-14T15:02:55.151Z",
+  "genere_le": "2026-12-14T16:02:38.729Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -19,23 +19,6 @@
       "recherches": []
     },
     {
-      "nom": "Lyon",
-      "court": "Lyon",
-      "titre": "Cercle de Lyon",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "69",
-      "depNom": "Rhône",
-      "region": "Auvergne-Rhône-Alpes",
-      "villes": "Lyon",
-      "lieu": "Rhône (69) · Lyon",
-      "lat": 45.75917,
-      "lon": 4.82965,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Roanne",
       "court": "Roanne",
       "titre": "Cercle de Roanne",
@@ -48,6 +31,23 @@
       "lieu": "Loire (42) · Roanne",
       "lat": 46.03531,
       "lon": 4.07251,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Saint-Etienne",
+      "court": "Saint-Etienne",
+      "titre": "Cercle de Saint-Etienne",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "42",
+      "depNom": "Loire",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Saint-Étienne",
+      "lieu": "Loire (42) · Saint-Étienne",
+      "lat": 45.43987,
+      "lon": 4.39527,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -106,42 +106,6 @@
       "recherches": []
     },
     {
-      "nom": "Morlaix",
-      "court": "Morlaix",
-      "titre": "Cercle de Morlaix",
-      "format": "presentiel",
-      "statut": "lancement",
-      "dep": "29",
-      "depNom": "Finistère",
-      "region": "Bretagne",
-      "villes": "Morlaix",
-      "lieu": "Finistère (29) · Morlaix",
-      "lat": 48.57707,
-      "lon": -3.82621,
-      "boosteuses": [
-        "Marie"
-      ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Saint-Brieuc",
-      "court": "Saint-Brieuc",
-      "titre": "Cercle de Saint-Brieuc",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "22",
-      "depNom": "Côtes-d'Armor",
-      "region": "Bretagne",
-      "villes": "Saint-Brieuc",
-      "lieu": "Côtes-d'Armor (22) · Saint-Brieuc",
-      "lat": 48.51572,
-      "lon": -2.7639,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Vannes",
       "court": "Vannes",
       "titre": "Cercle de Vannes",
@@ -171,6 +135,23 @@
       "lieu": "Haut-Rhin (68) · Mulhouse",
       "lat": 47.7517,
       "lon": 7.34367,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Reims",
+      "court": "Reims",
+      "titre": "Cercle de Reims",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "51",
+      "depNom": "Marne",
+      "region": "Grand Est",
+      "villes": "Reims",
+      "lieu": "Marne (51) · Reims",
+      "lat": 49.26019,
+      "lon": 4.02956,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -255,8 +236,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -513,13 +494,30 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "Pamiers",
-      "lieu": "Ariège (09) · Pamiers",
+      "villes": "",
+      "lieu": "Ariège (09)",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
         "Sandrine"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Montpellier",
+      "court": "Montpellier",
+      "titre": "Cercle de Montpellier",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "34",
+      "depNom": "Hérault",
+      "region": "Occitanie",
+      "villes": "Montpellier",
+      "lieu": "Hérault (34) · Montpellier",
+      "lat": 43.61131,
+      "lon": 3.88994,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
@@ -626,6 +624,23 @@
       "boosteuses": [
         "Mireille"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Cannes",
+      "court": "Cannes",
+      "titre": "Cercle de Cannes",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Cannes",
+      "lieu": "Alpes-Maritimes (06) · Cannes",
+      "lat": 43.55332,
+      "lon": 7.01363,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
