@@ -1,30 +1,30 @@
 {
-  "genere_le": "2026-12-14T11:01:04.405Z",
+  "genere_le": "2026-12-14T17:01:11.498Z",
   "semaine": {
-    "publications": 7,
-    "commentaires": 12,
+    "publications": 8,
+    "commentaires": 15,
     "membres_actives": 10,
-    "reactions": 25,
+    "reactions": 27,
     "espaces_actifs": [
       "Vie du réseau",
-      "Soutien visibilité",
-      "Duos"
+      "Présentations",
+      "Coup de Boost"
     ]
   },
   "mois": {
-    "publications": 38,
-    "commentaires": 92,
-    "membres_actives": 36,
-    "reactions": 168,
+    "publications": 40,
+    "commentaires": 97,
+    "membres_actives": 37,
+    "reactions": 175,
     "espaces_actifs": [
       "Coup de Boost",
       "Vie du réseau",
-      "Soutien visibilité"
+      "Présentations"
     ]
   },
-  "membres_total": 634,
-  "contacts_total": 634,
-  "publications_total": 411,
-  "commentaires_total": 949,
+  "membres_total": 637,
+  "contacts_total": 637,
+  "publications_total": 413,
+  "commentaires_total": 954,
   "evenements_a_venir_30j": 18
 }
