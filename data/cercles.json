@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-14T16:02:38.729Z",
+  "genere_le": "2026-12-14T17:00:47.226Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -14,6 +14,23 @@
       "lieu": "Isère (38) · Grenoble",
       "lat": 45.19397,
       "lon": 5.73206,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Lyon",
+      "court": "Lyon",
+      "titre": "Cercle de Lyon",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "69",
+      "depNom": "Rhône",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Lyon",
+      "lieu": "Rhône (69) · Lyon",
+      "lat": 45.75917,
+      "lon": 4.82965,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -102,6 +119,42 @@
       "boosteuses": [
         "Gaëlle"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Morlaix",
+      "court": "Morlaix",
+      "titre": "Cercle de Morlaix",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "29",
+      "depNom": "Finistère",
+      "region": "Bretagne",
+      "villes": "Morlaix",
+      "lieu": "Finistère (29) · Morlaix",
+      "lat": 48.57707,
+      "lon": -3.82621,
+      "boosteuses": [
+        "Marie"
+      ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Saint-Brieuc",
+      "court": "Saint-Brieuc",
+      "titre": "Cercle de Saint-Brieuc",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "22",
+      "depNom": "Côtes-d'Armor",
+      "region": "Bretagne",
+      "villes": "Saint-Brieuc",
+      "lieu": "Côtes-d'Armor (22) · Saint-Brieuc",
+      "lat": 48.51572,
+      "lon": -2.7639,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
@@ -494,8 +547,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "",
-      "lieu": "Ariège (09)",
+      "villes": "Pamiers",
+      "lieu": "Ariège (09) · Pamiers",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
