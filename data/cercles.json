@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-14T11:01:47.657Z",
+  "genere_le": "2026-12-14T12:00:33.240Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -331,8 +331,8 @@
       "dep": "92",
       "depNom": "Hauts-de-Seine",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Hauts-de-Seine (92)",
+      "villes": "Clamart",
+      "lieu": "Hauts-de-Seine (92) · Clamart",
       "lat": 48.7999,
       "lon": 2.26311,
       "boosteuses": [
@@ -600,8 +600,8 @@
       "dep": "44",
       "depNom": "Loire-Atlantique",
       "region": "Pays de la Loire",
-      "villes": "",
-      "lieu": "Loire-Atlantique (44)",
+      "villes": "Ancenis-Saint-Géréon",
+      "lieu": "Loire-Atlantique (44) · Ancenis-Saint-Géréon",
       "lat": 47.37208,
       "lon": -1.17891,
       "boosteuses": [
