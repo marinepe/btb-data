@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-15T14:01:39.927Z",
+  "genere_le": "2026-12-15T15:00:58.824Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -222,6 +222,23 @@
       "lieu": "Bas-Rhin (67) · Strasbourg",
       "lat": 48.58501,
       "lon": 7.7364,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Lille",
+      "court": "Lille",
+      "titre": "Cercle de Lille",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "59",
+      "depNom": "Nord",
+      "region": "Hauts-de-France",
+      "villes": "Lille",
+      "lieu": "Nord (59) · Lille",
+      "lat": 50.6282,
+      "lon": 3.06881,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
