@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T14:02:28.738Z",
+  "genere_le": "2026-12-16T15:01:11.582Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -509,8 +509,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Clermont-Dessous",
-      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
