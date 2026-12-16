@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T15:01:11.582Z",
+  "genere_le": "2026-12-16T16:02:19.059Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -78,8 +78,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Ille-et-Vilaine (35)",
+      "villes": "Saint-Malo",
+      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -112,8 +112,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "Quimper",
-      "lieu": "Finistère (29) · Quimper",
+      "villes": "",
+      "lieu": "Finistère (29)",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
@@ -509,8 +509,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -547,8 +547,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "Pamiers",
-      "lieu": "Ariège (09) · Pamiers",
+      "villes": "",
+      "lieu": "Ariège (09)",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
