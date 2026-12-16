@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T12:01:02.520Z",
+  "genere_le": "2026-12-16T13:01:29.228Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -693,23 +693,6 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Nice",
-      "court": "Nice",
-      "titre": "Cercle de Nice",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Nice",
-      "lieu": "Alpes-Maritimes (06) · Nice",
-      "lat": 43.70304,
-      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
