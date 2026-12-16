@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T13:01:29.228Z",
+  "genere_le": "2026-12-16T14:02:28.738Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -78,8 +78,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "Saint-Malo",
-      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
+      "villes": "",
+      "lieu": "Ille-et-Vilaine (35)",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -693,6 +693,23 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nice",
+      "court": "Nice",
+      "titre": "Cercle de Nice",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Nice",
+      "lieu": "Alpes-Maritimes (06) · Nice",
+      "lat": 43.70304,
+      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
