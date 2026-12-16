@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T10:01:31.273Z",
+  "genere_le": "2026-12-16T11:02:13.995Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -14,6 +14,23 @@
       "lieu": "Isère (38) · Grenoble",
       "lat": 45.19397,
       "lon": 5.73206,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Lyon",
+      "court": "Lyon",
+      "titre": "Cercle de Lyon",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "69",
+      "depNom": "Rhône",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Lyon",
+      "lieu": "Rhône (69) · Lyon",
+      "lat": 45.75917,
+      "lon": 4.82965,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -125,23 +142,6 @@
       "recherches": []
     },
     {
-      "nom": "Saint-Brieuc",
-      "court": "Saint-Brieuc",
-      "titre": "Cercle de Saint-Brieuc",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "22",
-      "depNom": "Côtes-d'Armor",
-      "region": "Bretagne",
-      "villes": "Saint-Brieuc",
-      "lieu": "Côtes-d'Armor (22) · Saint-Brieuc",
-      "lat": 48.51572,
-      "lon": -2.7639,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Vannes",
       "court": "Vannes",
       "titre": "Cercle de Vannes",
@@ -154,40 +154,6 @@
       "lieu": "Morbihan (56) · Vannes",
       "lat": 47.65834,
       "lon": -2.75985,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Mulhouse",
-      "court": "Mulhouse",
-      "titre": "Cercle de Mulhouse",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "68",
-      "depNom": "Haut-Rhin",
-      "region": "Grand Est",
-      "villes": "Mulhouse",
-      "lieu": "Haut-Rhin (68) · Mulhouse",
-      "lat": 47.7517,
-      "lon": 7.34367,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Reims",
-      "court": "Reims",
-      "titre": "Cercle de Reims",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "51",
-      "depNom": "Marne",
-      "region": "Grand Est",
-      "villes": "Reims",
-      "lieu": "Marne (51) · Reims",
-      "lat": 49.26019,
-      "lon": 4.02956,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
