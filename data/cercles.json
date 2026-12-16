@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T08:01:04.465Z",
+  "genere_le": "2026-12-16T09:02:09.064Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -227,23 +227,6 @@
       "recherches": []
     },
     {
-      "nom": "Lille",
-      "court": "Lille",
-      "titre": "Cercle de Lille",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "59",
-      "depNom": "Nord",
-      "region": "Hauts-de-France",
-      "villes": "Lille",
-      "lieu": "Nord (59) · Lille",
-      "lat": 50.6282,
-      "lon": 3.06881,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Meaux",
       "court": "Meaux",
       "titre": "Cercle de Meaux",
@@ -465,8 +448,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Villeneuve-sur-Lot",
-      "lieu": "Lot-et-Garonne (47) · Villeneuve-sur-Lot",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.40309,
       "lon": 0.70465,
       "boosteuses": [
@@ -600,8 +583,8 @@
       "dep": "44",
       "depNom": "Loire-Atlantique",
       "region": "Pays de la Loire",
-      "villes": "Ancenis-Saint-Géréon",
-      "lieu": "Loire-Atlantique (44) · Ancenis-Saint-Géréon",
+      "villes": "",
+      "lieu": "Loire-Atlantique (44)",
       "lat": 47.37208,
       "lon": -1.17891,
       "boosteuses": [
