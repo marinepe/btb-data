@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T17:01:31.323Z",
+  "genere_le": "2026-12-16T18:01:33.182Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -112,8 +112,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "Quimper",
-      "lieu": "Finistère (29) · Quimper",
+      "villes": "",
+      "lieu": "Finistère (29)",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
@@ -171,6 +171,23 @@
       "lieu": "Morbihan (56) · Vannes",
       "lat": 47.65834,
       "lon": -2.75985,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Mulhouse",
+      "court": "Mulhouse",
+      "titre": "Cercle de Mulhouse",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "68",
+      "depNom": "Haut-Rhin",
+      "region": "Grand Est",
+      "villes": "Mulhouse",
+      "lieu": "Haut-Rhin (68) · Mulhouse",
+      "lat": 47.7517,
+      "lon": 7.34367,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -375,23 +392,6 @@
       "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
       "lat": 48.80219,
       "lon": 2.48639,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Versailles",
-      "court": "Versailles",
-      "titre": "Cercle de Versailles",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "78",
-      "depNom": "Yvelines",
-      "region": "Île-de-France",
-      "villes": "Versailles",
-      "lieu": "Yvelines (78) · Versailles",
-      "lat": 48.80195,
-      "lon": 2.13108,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -676,6 +676,23 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nice",
+      "court": "Nice",
+      "titre": "Cercle de Nice",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Nice",
+      "lieu": "Alpes-Maritimes (06) · Nice",
+      "lat": 43.70304,
+      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
