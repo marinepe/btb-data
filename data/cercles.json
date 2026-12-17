@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-17T08:00:35.649Z",
+  "genere_le": "2026-12-17T09:01:15.999Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -78,8 +78,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "Saint-Malo",
-      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
+      "villes": "",
+      "lieu": "Ille-et-Vilaine (35)",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -289,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
