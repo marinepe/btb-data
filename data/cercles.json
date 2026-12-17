@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-17T11:02:05.121Z",
+  "genere_le": "2026-12-17T12:00:42.361Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -14,6 +14,23 @@
       "lieu": "Isère (38) · Grenoble",
       "lat": 45.19397,
       "lon": 5.73206,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Lyon",
+      "court": "Lyon",
+      "titre": "Cercle de Lyon",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "69",
+      "depNom": "Rhône",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Lyon",
+      "lieu": "Rhône (69) · Lyon",
+      "lat": 45.75917,
+      "lon": 4.82965,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -473,8 +490,8 @@
       "dep": "33",
       "depNom": "Gironde",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Gironde (33)",
+      "villes": "Bordeaux",
+      "lieu": "Gironde (33) · Bordeaux",
       "lat": 44.8367,
       "lon": -0.58105,
       "boosteuses": [
@@ -492,8 +509,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -693,6 +710,23 @@
       "lieu": "Alpes-Maritimes (06) · Nice",
       "lat": 43.70304,
       "lon": 7.27906,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Toulon",
+      "court": "Toulon",
+      "titre": "Cercle de Toulon",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "83",
+      "depNom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Toulon",
+      "lieu": "Var (83) · Toulon",
+      "lat": 43.12543,
+      "lon": 5.92988,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
