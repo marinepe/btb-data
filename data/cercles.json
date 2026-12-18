@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-18T09:00:49.268Z",
+  "genere_le": "2026-12-18T10:00:33.088Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -299,9 +299,20 @@
       "metiers": [
         "Agence de communication",
         "Thérapeute",
-        "Coach et formatrice"
+        "Coach et formatrice",
+        "Conseil en management"
       ],
-      "recherches": []
+      "recherches": [
+        "Avocate",
+        "Experte comptable commissaire aux comptes",
+        "DAF externalisée",
+        "Photographe",
+        "Conseil en gestion de patrimoine",
+        "Community Manager",
+        "Architecte",
+        "Agent Immobilier",
+        "Directrice commerciale externalisée"
+      ]
     },
     {
       "nom": "Carrières-sous Poissy",
