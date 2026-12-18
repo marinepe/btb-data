@@ -1,30 +1,30 @@
 {
-  "genere_le": "2026-12-18T17:01:02.184Z",
+  "genere_le": "2026-12-18T23:01:01.525Z",
   "semaine": {
     "publications": 10,
-    "commentaires": 15,
+    "commentaires": 17,
     "membres_actives": 14,
     "reactions": 41,
     "espaces_actifs": [
       "Rencontres",
-      "Présentations",
-      "Soutien visibilité"
+      "Soutien visibilité",
+      "Présentations"
     ]
   },
   "mois": {
     "publications": 39,
-    "commentaires": 85,
+    "commentaires": 87,
     "membres_actives": 35,
     "reactions": 158,
     "espaces_actifs": [
       "Coup de Boost",
       "Vie du réseau",
-      "Rencontres"
+      "Soutien visibilité"
     ]
   },
   "membres_total": 647,
   "contacts_total": 647,
   "publications_total": 419,
-  "commentaires_total": 963,
+  "commentaires_total": 965,
   "evenements_a_venir_30j": 18
 }
