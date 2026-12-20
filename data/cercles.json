@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-20T10:02:08.689Z",
+  "genere_le": "2026-12-20T11:01:17.809Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -188,6 +188,23 @@
       "lieu": "Haut-Rhin (68) · Mulhouse",
       "lat": 47.7517,
       "lon": 7.34367,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Reims",
+      "court": "Reims",
+      "titre": "Cercle de Reims",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "51",
+      "depNom": "Marne",
+      "region": "Grand Est",
+      "villes": "Reims",
+      "lieu": "Marne (51) · Reims",
+      "lat": 49.26019,
+      "lon": 4.02956,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
