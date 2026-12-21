@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-21T09:01:55.832Z",
+  "genere_le": "2026-12-21T10:01:57.863Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -112,8 +112,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "Quimper",
-      "lieu": "Finistère (29) · Quimper",
+      "villes": "",
+      "lieu": "Finistère (29)",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
@@ -205,23 +205,6 @@
       "lieu": "Marne (51) · Reims",
       "lat": 49.26019,
       "lon": 4.02956,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Strasbourg",
-      "court": "Strasbourg",
-      "titre": "Cercle de Strasbourg",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "67",
-      "depNom": "Bas-Rhin",
-      "region": "Grand Est",
-      "villes": "Strasbourg",
-      "lieu": "Bas-Rhin (67) · Strasbourg",
-      "lat": 48.58501,
-      "lon": 7.7364,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -669,6 +652,25 @@
       "lat": 47.21811,
       "lon": -1.55302,
       "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Marseille",
+      "court": "Marseille",
+      "titre": "Cercle de Marseille",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "13",
+      "depNom": "Bouches-du-Rhône",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Marseille",
+      "lieu": "Bouches-du-Rhône (13) · Marseille",
+      "lat": 43.29337,
+      "lon": 5.37133,
+      "boosteuses": [
+        "Mireille"
+      ],
       "metiers": [],
       "recherches": []
     },
