@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-21T15:02:12.831Z",
+  "genere_le": "2026-12-21T16:02:00.533Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -227,23 +227,6 @@
       "recherches": []
     },
     {
-      "nom": "Lille",
-      "court": "Lille",
-      "titre": "Cercle de Lille",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "59",
-      "depNom": "Nord",
-      "region": "Hauts-de-France",
-      "villes": "Lille",
-      "lieu": "Nord (59) · Lille",
-      "lat": 50.6282,
-      "lon": 3.06881,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Meaux",
       "court": "Meaux",
       "titre": "Cercle de Meaux",
@@ -361,8 +344,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.86555,
       "lon": 2.37468,
       "boosteuses": [
@@ -380,8 +363,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Saint-Germain-en-Laye",
-      "lieu": "Yvelines (78) · Saint-Germain-en-Laye",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.8984,
       "lon": 2.09199,
       "boosteuses": [
@@ -420,23 +403,6 @@
       "lieu": "Yvelines (78) · Versailles",
       "lat": 48.80195,
       "lon": 2.13108,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Rouen",
-      "court": "Rouen",
-      "titre": "Cercle de Rouen",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "76",
-      "depNom": "Seine-Maritime",
-      "region": "Normandie",
-      "villes": "Rouen",
-      "lieu": "Seine-Maritime (76) · Rouen",
-      "lat": 49.44014,
-      "lon": 1.0894,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -647,8 +613,8 @@
       "dep": "53",
       "depNom": "Mayenne",
       "region": "Pays de la Loire",
-      "villes": "",
-      "lieu": "Mayenne (53)",
+      "villes": "Laval",
+      "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
       "boosteuses": [],
@@ -688,6 +654,23 @@
       "boosteuses": [
         "Mireille"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Cannes",
+      "court": "Cannes",
+      "titre": "Cercle de Cannes",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Cannes",
+      "lieu": "Alpes-Maritimes (06) · Cannes",
+      "lat": 43.55332,
+      "lon": 7.01363,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
