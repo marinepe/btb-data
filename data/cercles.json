@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-21T11:02:49.766Z",
+  "genere_le": "2026-12-21T12:00:53.257Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -78,8 +78,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Ille-et-Vilaine (35)",
+      "villes": "Saint-Malo",
+      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -721,6 +721,23 @@
       "lieu": "Alpes-Maritimes (06) · Nice",
       "lat": 43.70304,
       "lon": 7.27906,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Toulon",
+      "court": "Toulon",
+      "titre": "Cercle de Toulon",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "83",
+      "depNom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Toulon",
+      "lieu": "Var (83) · Toulon",
+      "lat": 43.12543,
+      "lon": 5.92988,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
