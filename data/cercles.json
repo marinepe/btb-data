@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-21T14:01:45.669Z",
+  "genere_le": "2026-12-21T15:02:12.831Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -289,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -361,8 +361,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.86555,
       "lon": 2.37468,
       "boosteuses": [
@@ -647,8 +647,8 @@
       "dep": "53",
       "depNom": "Mayenne",
       "region": "Pays de la Loire",
-      "villes": "Laval",
-      "lieu": "Mayenne (53) · Laval",
+      "villes": "",
+      "lieu": "Mayenne (53)",
       "lat": 48.07337,
       "lon": -0.77288,
       "boosteuses": [],
@@ -688,23 +688,6 @@
       "boosteuses": [
         "Mireille"
       ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Cannes",
-      "court": "Cannes",
-      "titre": "Cercle de Cannes",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Cannes",
-      "lieu": "Alpes-Maritimes (06) · Cannes",
-      "lat": 43.55332,
-      "lon": 7.01363,
-      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
