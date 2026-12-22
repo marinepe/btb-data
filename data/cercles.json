@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-22T19:01:22.853Z",
+  "genere_le": "2026-12-22T20:01:00.569Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -387,6 +387,23 @@
       "boosteuses": [
         "Apolline"
       ],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Saint-Maur",
+      "court": "Saint-Maur",
+      "titre": "Cercle de Saint-Maur",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "94",
+      "depNom": "Val-de-Marne",
+      "region": "Île-de-France",
+      "villes": "Saint-Maur-des-Fossés",
+      "lieu": "Val-de-Marne (94) · Saint-Maur-des-Fossés",
+      "lat": 48.80219,
+      "lon": 2.48639,
+      "boosteuses": [],
       "metiers": [],
       "recherches": []
     },
