@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-22T13:02:20.691Z",
+  "genere_le": "2026-12-22T14:02:50.968Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -227,23 +227,6 @@
       "recherches": []
     },
     {
-      "nom": "Lille",
-      "court": "Lille",
-      "titre": "Cercle de Lille",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "59",
-      "depNom": "Nord",
-      "region": "Hauts-de-France",
-      "villes": "Lille",
-      "lieu": "Nord (59) · Lille",
-      "lat": 50.6282,
-      "lon": 3.06881,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Meaux",
       "court": "Meaux",
       "titre": "Cercle de Meaux",
@@ -323,8 +306,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Carrières-sous-Poissy",
-      "lieu": "Yvelines (78) · Carrières-sous-Poissy",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.94375,
       "lon": 2.03511,
       "boosteuses": [
@@ -408,23 +391,6 @@
       "recherches": []
     },
     {
-      "nom": "Versailles",
-      "court": "Versailles",
-      "titre": "Cercle de Versailles",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "78",
-      "depNom": "Yvelines",
-      "region": "Île-de-France",
-      "villes": "Versailles",
-      "lieu": "Yvelines (78) · Versailles",
-      "lat": 48.80195,
-      "lon": 2.13108,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Rouen",
       "court": "Rouen",
       "titre": "Cercle de Rouen",
@@ -476,8 +442,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Villeneuve-sur-Lot",
+      "lieu": "Lot-et-Garonne (47) · Villeneuve-sur-Lot",
       "lat": 44.40309,
       "lon": 0.70465,
       "boosteuses": [
@@ -520,8 +486,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Clermont-Dessous",
-      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -558,8 +524,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "",
-      "lieu": "Ariège (09)",
+      "villes": "Pamiers",
+      "lieu": "Ariège (09) · Pamiers",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
