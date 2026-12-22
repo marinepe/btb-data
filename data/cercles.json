@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-22T10:01:47.596Z",
+  "genere_le": "2026-12-22T11:01:43.048Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -323,8 +323,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Carrières-sous-Poissy",
-      "lieu": "Yvelines (78) · Carrières-sous-Poissy",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.94375,
       "lon": 2.03511,
       "boosteuses": [
@@ -408,18 +408,18 @@
       "recherches": []
     },
     {
-      "nom": "Versailles",
-      "court": "Versailles",
-      "titre": "Cercle de Versailles",
+      "nom": "Rouen",
+      "court": "Rouen",
+      "titre": "Cercle de Rouen",
       "format": "presentiel",
       "statut": "devenir",
-      "dep": "78",
-      "depNom": "Yvelines",
-      "region": "Île-de-France",
-      "villes": "Versailles",
-      "lieu": "Yvelines (78) · Versailles",
-      "lat": 48.80195,
-      "lon": 2.13108,
+      "dep": "76",
+      "depNom": "Seine-Maritime",
+      "region": "Normandie",
+      "villes": "Rouen",
+      "lieu": "Seine-Maritime (76) · Rouen",
+      "lat": 49.44014,
+      "lon": 1.0894,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -541,8 +541,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "",
-      "lieu": "Ariège (09)",
+      "villes": "Pamiers",
+      "lieu": "Ariège (09) · Pamiers",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
@@ -652,25 +652,6 @@
       "lat": 47.21811,
       "lon": -1.55302,
       "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Marseille",
-      "court": "Marseille",
-      "titre": "Cercle de Marseille",
-      "format": "presentiel",
-      "statut": "lancement",
-      "dep": "13",
-      "depNom": "Bouches-du-Rhône",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Marseille",
-      "lieu": "Bouches-du-Rhône (13) · Marseille",
-      "lat": 43.29337,
-      "lon": 5.37133,
-      "boosteuses": [
-        "Mireille"
-      ],
       "metiers": [],
       "recherches": []
     },
