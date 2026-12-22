@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-22T09:03:04.513Z",
+  "genere_le": "2026-12-22T10:01:47.596Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -289,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -425,23 +425,6 @@
       "recherches": []
     },
     {
-      "nom": "Rouen",
-      "court": "Rouen",
-      "titre": "Cercle de Rouen",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "76",
-      "depNom": "Seine-Maritime",
-      "region": "Normandie",
-      "villes": "Rouen",
-      "lieu": "Seine-Maritime (76) · Rouen",
-      "lat": 49.44014,
-      "lon": 1.0894,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Agen",
       "court": "Agen",
       "titre": "Cercle d'Agen",
@@ -501,8 +484,8 @@
       "dep": "33",
       "depNom": "Gironde",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Gironde (33)",
+      "villes": "Bordeaux",
+      "lieu": "Gironde (33) · Bordeaux",
       "lat": 44.8367,
       "lon": -0.58105,
       "boosteuses": [
@@ -581,6 +564,23 @@
       "lieu": "Hérault (34) · Montpellier",
       "lat": 43.61131,
       "lon": 3.88994,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Toulouse",
+      "court": "Toulouse",
+      "titre": "Cercle de Toulouse",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "31",
+      "depNom": "Haute-Garonne",
+      "region": "Occitanie",
+      "villes": "Toulouse",
+      "lieu": "Haute-Garonne (31) · Toulouse",
+      "lat": 43.60579,
+      "lon": 1.44863,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -704,6 +704,23 @@
       "lieu": "Alpes-Maritimes (06) · Nice",
       "lat": 43.70304,
       "lon": 7.27906,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Toulon",
+      "court": "Toulon",
+      "titre": "Cercle de Toulon",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "83",
+      "depNom": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Toulon",
+      "lieu": "Var (83) · Toulon",
+      "lat": 43.12543,
+      "lon": 5.92988,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
