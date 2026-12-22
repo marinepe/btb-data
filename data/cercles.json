@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-22T08:00:40.625Z",
+  "genere_le": "2026-12-22T09:03:04.513Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -289,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -501,8 +501,8 @@
       "dep": "33",
       "depNom": "Gironde",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Bordeaux",
-      "lieu": "Gironde (33) · Bordeaux",
+      "villes": "",
+      "lieu": "Gironde (33)",
       "lat": 44.8367,
       "lon": -0.58105,
       "boosteuses": [
@@ -558,8 +558,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "Pamiers",
-      "lieu": "Ariège (09) · Pamiers",
+      "villes": "",
+      "lieu": "Ariège (09)",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
@@ -581,23 +581,6 @@
       "lieu": "Hérault (34) · Montpellier",
       "lat": 43.61131,
       "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Toulouse",
-      "court": "Toulouse",
-      "titre": "Cercle de Toulouse",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "31",
-      "depNom": "Haute-Garonne",
-      "region": "Occitanie",
-      "villes": "Toulouse",
-      "lieu": "Haute-Garonne (31) · Toulouse",
-      "lat": 43.60579,
-      "lon": 1.44863,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -721,23 +704,6 @@
       "lieu": "Alpes-Maritimes (06) · Nice",
       "lat": 43.70304,
       "lon": 7.27906,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Toulon",
-      "court": "Toulon",
-      "titre": "Cercle de Toulon",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "83",
-      "depNom": "Var",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Toulon",
-      "lieu": "Var (83) · Toulon",
-      "lat": 43.12543,
-      "lon": 5.92988,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
