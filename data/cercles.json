@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-25T17:01:32.873Z",
+  "genere_le": "2026-12-25T18:01:10.079Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -581,23 +581,6 @@
       "lieu": "Hérault (34) · Montpellier",
       "lat": 43.61131,
       "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Toulouse",
-      "court": "Toulouse",
-      "titre": "Cercle de Toulouse",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "31",
-      "depNom": "Haute-Garonne",
-      "region": "Occitanie",
-      "villes": "Toulouse",
-      "lieu": "Haute-Garonne (31) · Toulouse",
-      "lat": 43.60579,
-      "lon": 1.44863,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
