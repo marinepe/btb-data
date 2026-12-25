@@ -1,7 +1,7 @@
 {
-  "genere_le": "2026-12-25T11:01:01.450Z",
+  "genere_le": "2026-12-25T17:01:01.358Z",
   "semaine": {
-    "publications": 6,
+    "publications": 5,
     "commentaires": 10,
     "membres_actives": 10,
     "reactions": 17,
@@ -12,13 +12,13 @@
     ]
   },
   "mois": {
-    "publications": 39,
-    "commentaires": 76,
-    "membres_actives": 35,
-    "reactions": 140,
+    "publications": 35,
+    "commentaires": 73,
+    "membres_actives": 34,
+    "reactions": 127,
     "espaces_actifs": [
-      "Coup de Boost",
       "Rencontres",
+      "Coup de Boost",
       "Vie du réseau"
     ]
   },
