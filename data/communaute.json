@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-26T05:01:00.794Z",
+  "genere_le": "2026-12-26T11:01:01.498Z",
   "semaine": {
     "publications": 5,
     "commentaires": 8,
@@ -13,7 +13,7 @@
   },
   "mois": {
     "publications": 35,
-    "commentaires": 68,
+    "commentaires": 66,
     "membres_actives": 33,
     "reactions": 127,
     "espaces_actifs": [
@@ -26,5 +26,5 @@
   "contacts_total": 650,
   "publications_total": 424,
   "commentaires_total": 973,
-  "evenements_a_venir_30j": 26
+  "evenements_a_venir_30j": 28
 }
