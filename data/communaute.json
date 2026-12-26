@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-26T17:01:02.489Z",
+  "genere_le": "2026-12-26T23:01:02.260Z",
   "semaine": {
     "publications": 5,
     "commentaires": 8,
@@ -12,14 +12,14 @@
     ]
   },
   "mois": {
-    "publications": 34,
+    "publications": 31,
     "commentaires": 63,
     "membres_actives": 33,
-    "reactions": 127,
+    "reactions": 104,
     "espaces_actifs": [
       "Rencontres",
-      "Vie du réseau",
-      "Soutien visibilité"
+      "Soutien visibilité",
+      "Vie du réseau"
     ]
   },
   "membres_total": 650,
