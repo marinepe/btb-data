@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-28T19:01:34.174Z",
+  "genere_le": "2026-12-28T20:01:41.418Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -533,6 +533,23 @@
       "recherches": []
     },
     {
+      "nom": "Biarritz",
+      "court": "Biarritz",
+      "titre": "Cercle de Biarritz",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "64",
+      "depNom": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "villes": "Biarritz",
+      "lieu": "Pyrénées-Atlantiques (64) · Biarritz",
+      "lat": 43.48285,
+      "lon": -1.55882,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Pamiers",
       "court": "Pamiers",
       "titre": "Cercle de Pamiers",
@@ -594,8 +611,8 @@
       "dep": "44",
       "depNom": "Loire-Atlantique",
       "region": "Pays de la Loire",
-      "villes": "Ancenis-Saint-Géréon",
-      "lieu": "Loire-Atlantique (44) · Ancenis-Saint-Géréon",
+      "villes": "",
+      "lieu": "Loire-Atlantique (44)",
       "lat": 47.37208,
       "lon": -1.17891,
       "boosteuses": [
