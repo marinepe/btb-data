@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-28T21:01:49.931Z",
+  "genere_le": "2026-12-28T22:00:55.573Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -31,6 +31,23 @@
       "lieu": "Rhône (69) · Lyon",
       "lat": 45.75917,
       "lon": 4.82965,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Roanne",
+      "court": "Roanne",
+      "titre": "Cercle de Roanne",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "42",
+      "depNom": "Loire",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Roanne",
+      "lieu": "Loire (42) · Roanne",
+      "lat": 46.03531,
+      "lon": 4.07251,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
@@ -272,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -503,8 +520,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -569,6 +586,23 @@
       "recherches": []
     },
     {
+      "nom": "Toulouse",
+      "court": "Toulouse",
+      "titre": "Cercle de Toulouse",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "31",
+      "depNom": "Haute-Garonne",
+      "region": "Occitanie",
+      "villes": "Toulouse",
+      "lieu": "Haute-Garonne (31) · Toulouse",
+      "lat": 43.60579,
+      "lon": 1.44863,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Ancenis",
       "court": "Ancenis",
       "titre": "Cercle d'Ancenis",
@@ -613,8 +647,8 @@
       "dep": "53",
       "depNom": "Mayenne",
       "region": "Pays de la Loire",
-      "villes": "",
-      "lieu": "Mayenne (53)",
+      "villes": "Laval",
+      "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
       "boosteuses": [],
