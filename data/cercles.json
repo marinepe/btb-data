@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-28T09:01:20.338Z",
+  "genere_le": "2026-12-28T10:02:00.043Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -569,23 +569,6 @@
       "recherches": []
     },
     {
-      "nom": "Montpellier",
-      "court": "Montpellier",
-      "titre": "Cercle de Montpellier",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "34",
-      "depNom": "Hérault",
-      "region": "Occitanie",
-      "villes": "Montpellier",
-      "lieu": "Hérault (34) · Montpellier",
-      "lat": 43.61131,
-      "lon": 3.88994,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Toulouse",
       "court": "Toulouse",
       "titre": "Cercle de Toulouse",
@@ -651,23 +634,6 @@
       "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Nantes",
-      "court": "Nantes",
-      "titre": "Cercle de Nantes",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "44",
-      "depNom": "Loire-Atlantique",
-      "region": "Pays de la Loire",
-      "villes": "Nantes",
-      "lieu": "Loire-Atlantique (44) · Nantes",
-      "lat": 47.21811,
-      "lon": -1.55302,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
