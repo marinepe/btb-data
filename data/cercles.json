@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-28T16:02:37.645Z",
+  "genere_le": "2026-12-28T17:02:52.788Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -78,8 +78,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "Saint-Malo",
-      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
+      "villes": "",
+      "lieu": "Ille-et-Vilaine (35)",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -425,23 +425,6 @@
       "recherches": []
     },
     {
-      "nom": "Rouen",
-      "court": "Rouen",
-      "titre": "Cercle de Rouen",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "76",
-      "depNom": "Seine-Maritime",
-      "region": "Normandie",
-      "villes": "Rouen",
-      "lieu": "Seine-Maritime (76) · Rouen",
-      "lat": 49.44014,
-      "lon": 1.0894,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Agen",
       "court": "Agen",
       "titre": "Cercle d'Agen",
@@ -450,8 +433,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Agen",
+      "lieu": "Lot-et-Garonne (47) · Agen",
       "lat": 44.20147,
       "lon": 0.61419,
       "boosteuses": [
@@ -476,8 +459,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Villeneuve-sur-Lot",
-      "lieu": "Lot-et-Garonne (47) · Villeneuve-sur-Lot",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.40309,
       "lon": 0.70465,
       "boosteuses": [
@@ -520,8 +503,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Clermont-Dessous",
-      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -530,23 +513,6 @@
       "metiers": [
         "Mandataire d'assurance"
       ],
-      "recherches": []
-    },
-    {
-      "nom": "Biarritz",
-      "court": "Biarritz",
-      "titre": "Cercle de Biarritz",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "64",
-      "depNom": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "villes": "Biarritz",
-      "lieu": "Pyrénées-Atlantiques (64) · Biarritz",
-      "lat": 43.48285,
-      "lon": -1.55882,
-      "boosteuses": [],
-      "metiers": [],
       "recherches": []
     },
     {
@@ -647,8 +613,8 @@
       "dep": "53",
       "depNom": "Mayenne",
       "region": "Pays de la Loire",
-      "villes": "",
-      "lieu": "Mayenne (53)",
+      "villes": "Laval",
+      "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
       "boosteuses": [],
@@ -704,23 +670,6 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Nice",
-      "court": "Nice",
-      "titre": "Cercle de Nice",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "06",
-      "depNom": "Alpes-Maritimes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "villes": "Nice",
-      "lieu": "Alpes-Maritimes (06) · Nice",
-      "lat": 43.70304,
-      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
