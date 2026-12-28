@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-28T14:01:51.481Z",
+  "genere_le": "2026-12-28T15:02:58.165Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -36,23 +36,6 @@
       "recherches": []
     },
     {
-      "nom": "Roanne",
-      "court": "Roanne",
-      "titre": "Cercle de Roanne",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "42",
-      "depNom": "Loire",
-      "region": "Auvergne-Rhône-Alpes",
-      "villes": "Roanne",
-      "lieu": "Loire (42) · Roanne",
-      "lat": 46.03531,
-      "lon": 4.07251,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Saint-Etienne",
       "court": "Saint-Etienne",
       "titre": "Cercle de Saint-Etienne",
@@ -78,8 +61,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "Saint-Malo",
-      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
+      "villes": "",
+      "lieu": "Ille-et-Vilaine (35)",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -408,6 +391,23 @@
       "recherches": []
     },
     {
+      "nom": "Versailles",
+      "court": "Versailles",
+      "titre": "Cercle de Versailles",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "78",
+      "depNom": "Yvelines",
+      "region": "Île-de-France",
+      "villes": "Versailles",
+      "lieu": "Yvelines (78) · Versailles",
+      "lat": 48.80195,
+      "lon": 2.13108,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Rouen",
       "court": "Rouen",
       "titre": "Cercle de Rouen",
@@ -459,8 +459,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Villeneuve-sur-Lot",
-      "lieu": "Lot-et-Garonne (47) · Villeneuve-sur-Lot",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.40309,
       "lon": 0.70465,
       "boosteuses": [
@@ -503,8 +503,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Clermont-Dessous",
-      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
