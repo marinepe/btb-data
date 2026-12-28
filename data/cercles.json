@@ -1,6 +1,23 @@
 {
-  "genere_le": "2026-12-28T18:02:20.528Z",
+  "genere_le": "2026-12-28T19:01:34.174Z",
   "cercles": [
+    {
+      "nom": "Grenoble",
+      "court": "Grenoble",
+      "titre": "Cercle de Grenoble",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "38",
+      "depNom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Grenoble",
+      "lieu": "Isère (38) · Grenoble",
+      "lat": 45.19397,
+      "lon": 5.73206,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
     {
       "nom": "Lyon",
       "court": "Lyon",
@@ -484,8 +501,8 @@
       "dep": "33",
       "depNom": "Gironde",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Gironde (33)",
+      "villes": "Bordeaux",
+      "lieu": "Gironde (33) · Bordeaux",
       "lat": 44.8367,
       "lon": -0.58105,
       "boosteuses": [
@@ -513,23 +530,6 @@
       "metiers": [
         "Mandataire d'assurance"
       ],
-      "recherches": []
-    },
-    {
-      "nom": "Biarritz",
-      "court": "Biarritz",
-      "titre": "Cercle de Biarritz",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "64",
-      "depNom": "Pyrénées-Atlantiques",
-      "region": "Nouvelle-Aquitaine",
-      "villes": "Biarritz",
-      "lieu": "Pyrénées-Atlantiques (64) · Biarritz",
-      "lat": 43.48285,
-      "lon": -1.55882,
-      "boosteuses": [],
-      "metiers": [],
       "recherches": []
     },
     {
@@ -687,6 +687,23 @@
       "lieu": "Alpes-Maritimes (06) · Cannes",
       "lat": 43.55332,
       "lon": 7.01363,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nice",
+      "court": "Nice",
+      "titre": "Cercle de Nice",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "06",
+      "depNom": "Alpes-Maritimes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Nice",
+      "lieu": "Alpes-Maritimes (06) · Nice",
+      "lat": 43.70304,
+      "lon": 7.27906,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
