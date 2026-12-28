@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-28T15:02:58.165Z",
+  "genere_le": "2026-12-28T16:02:37.645Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -36,6 +36,23 @@
       "recherches": []
     },
     {
+      "nom": "Roanne",
+      "court": "Roanne",
+      "titre": "Cercle de Roanne",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "42",
+      "depNom": "Loire",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Roanne",
+      "lieu": "Loire (42) · Roanne",
+      "lat": 46.03531,
+      "lon": 4.07251,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Saint-Etienne",
       "court": "Saint-Etienne",
       "titre": "Cercle de Saint-Etienne",
@@ -61,8 +78,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Ille-et-Vilaine (35)",
+      "villes": "Saint-Malo",
+      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -433,8 +450,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Agen",
-      "lieu": "Lot-et-Garonne (47) · Agen",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.20147,
       "lon": 0.61419,
       "boosteuses": [
@@ -459,8 +476,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Villeneuve-sur-Lot",
+      "lieu": "Lot-et-Garonne (47) · Villeneuve-sur-Lot",
       "lat": 44.40309,
       "lon": 0.70465,
       "boosteuses": [
@@ -503,8 +520,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -630,8 +647,8 @@
       "dep": "53",
       "depNom": "Mayenne",
       "region": "Pays de la Loire",
-      "villes": "Laval",
-      "lieu": "Mayenne (53) · Laval",
+      "villes": "",
+      "lieu": "Mayenne (53)",
       "lat": 48.07337,
       "lon": -0.77288,
       "boosteuses": [],
