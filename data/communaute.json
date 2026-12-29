@@ -1,14 +1,14 @@
 {
-  "genere_le": "2026-12-29T05:01:01.504Z",
+  "genere_le": "2026-12-29T11:01:03.527Z",
   "semaine": {
-    "publications": 4,
+    "publications": 3,
     "commentaires": 7,
-    "membres_actives": 8,
+    "membres_actives": 7,
     "reactions": 19,
     "espaces_actifs": [
       "Vie du réseau",
-      "Soutien visibilité",
-      "Rencontres"
+      "Rencontres",
+      "Soutien visibilité"
     ]
   },
   "mois": {
@@ -26,5 +26,5 @@
   "contacts_total": 650,
   "publications_total": 424,
   "commentaires_total": 973,
-  "evenements_a_venir_30j": 31
+  "evenements_a_venir_30j": 33
 }
