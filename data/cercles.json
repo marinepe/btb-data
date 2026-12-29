@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-29T16:01:55.040Z",
+  "genere_le": "2026-12-29T17:02:29.851Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -36,23 +36,6 @@
       "recherches": []
     },
     {
-      "nom": "Roanne",
-      "court": "Roanne",
-      "titre": "Cercle de Roanne",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "42",
-      "depNom": "Loire",
-      "region": "Auvergne-Rhône-Alpes",
-      "villes": "Roanne",
-      "lieu": "Loire (42) · Roanne",
-      "lat": 46.03531,
-      "lon": 4.07251,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Saint-Etienne",
       "court": "Saint-Etienne",
       "titre": "Cercle de Saint-Etienne",
@@ -78,8 +61,8 @@
       "dep": "35",
       "depNom": "Ille-et-Vilaine",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Ille-et-Vilaine (35)",
+      "villes": "Saint-Malo",
+      "lieu": "Ille-et-Vilaine (35) · Saint-Malo",
       "lat": 48.65058,
       "lon": -2.02315,
       "boosteuses": [
@@ -176,23 +159,6 @@
       "recherches": []
     },
     {
-      "nom": "Reims",
-      "court": "Reims",
-      "titre": "Cercle de Reims",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "51",
-      "depNom": "Marne",
-      "region": "Grand Est",
-      "villes": "Reims",
-      "lieu": "Marne (51) · Reims",
-      "lat": 49.26019,
-      "lon": 4.02956,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Strasbourg",
       "court": "Strasbourg",
       "titre": "Cercle de Strasbourg",
@@ -272,8 +238,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
