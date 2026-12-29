@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-29T10:02:50.515Z",
+  "genere_le": "2026-12-29T11:03:10.583Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -53,23 +53,6 @@
       "recherches": []
     },
     {
-      "nom": "Saint-Etienne",
-      "court": "Saint-Etienne",
-      "titre": "Cercle de Saint-Etienne",
-      "format": "presentiel",
-      "statut": "devenir",
-      "dep": "42",
-      "depNom": "Loire",
-      "region": "Auvergne-Rhône-Alpes",
-      "villes": "Saint-Étienne",
-      "lieu": "Loire (42) · Saint-Étienne",
-      "lat": 45.43987,
-      "lon": 4.39527,
-      "boosteuses": [],
-      "metiers": [],
-      "recherches": []
-    },
-    {
       "nom": "Côte d’Emeraude",
       "court": "Côte d’Emeraude",
       "titre": "Cercle de la Côte d'Émeraude",
@@ -118,25 +101,6 @@
       "lon": -4.10792,
       "boosteuses": [
         "Gaëlle"
-      ],
-      "metiers": [],
-      "recherches": []
-    },
-    {
-      "nom": "Morlaix",
-      "court": "Morlaix",
-      "titre": "Cercle de Morlaix",
-      "format": "presentiel",
-      "statut": "lancement",
-      "dep": "29",
-      "depNom": "Finistère",
-      "region": "Bretagne",
-      "villes": "Morlaix",
-      "lieu": "Finistère (29) · Morlaix",
-      "lat": 48.57707,
-      "lon": -3.82621,
-      "boosteuses": [
-        "Marie"
       ],
       "metiers": [],
       "recherches": []
@@ -289,8 +253,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -361,8 +325,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.86555,
       "lon": 2.37468,
       "boosteuses": [
@@ -380,8 +344,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Yvelines (78)",
+      "villes": "Saint-Germain-en-Laye",
+      "lieu": "Yvelines (78) · Saint-Germain-en-Laye",
       "lat": 48.8984,
       "lon": 2.09199,
       "boosteuses": [
@@ -520,8 +484,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Clermont-Dessous",
+      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -558,8 +522,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "",
-      "lieu": "Ariège (09)",
+      "villes": "Pamiers",
+      "lieu": "Ariège (09) · Pamiers",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
@@ -647,8 +611,8 @@
       "dep": "53",
       "depNom": "Mayenne",
       "region": "Pays de la Loire",
-      "villes": "",
-      "lieu": "Mayenne (53)",
+      "villes": "Laval",
+      "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
       "boosteuses": [],
