@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-29T09:01:02.952Z",
+  "genere_le": "2026-12-29T10:02:50.515Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -289,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "Paris",
-      "lieu": "Paris (75) · Paris",
+      "villes": "",
+      "lieu": "Paris (75)",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -380,8 +380,8 @@
       "dep": "78",
       "depNom": "Yvelines",
       "region": "Île-de-France",
-      "villes": "Saint-Germain-en-Laye",
-      "lieu": "Yvelines (78) · Saint-Germain-en-Laye",
+      "villes": "",
+      "lieu": "Yvelines (78)",
       "lat": 48.8984,
       "lon": 2.09199,
       "boosteuses": [
@@ -520,8 +520,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "Clermont-Dessous",
-      "lieu": "Lot-et-Garonne (47) · Clermont-Dessous",
+      "villes": "",
+      "lieu": "Lot-et-Garonne (47)",
       "lat": 44.24604,
       "lon": 0.42129,
       "boosteuses": [
@@ -558,8 +558,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "Pamiers",
-      "lieu": "Ariège (09) · Pamiers",
+      "villes": "",
+      "lieu": "Ariège (09)",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
@@ -647,8 +647,8 @@
       "dep": "53",
       "depNom": "Mayenne",
       "region": "Pays de la Loire",
-      "villes": "Laval",
-      "lieu": "Mayenne (53) · Laval",
+      "villes": "",
+      "lieu": "Mayenne (53)",
       "lat": 48.07337,
       "lon": -0.77288,
       "boosteuses": [],
