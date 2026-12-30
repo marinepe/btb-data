@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-30T14:01:29.211Z",
+  "genere_le": "2026-12-30T15:01:53.940Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -289,8 +289,8 @@
       "dep": "75",
       "depNom": "Paris",
       "region": "Île-de-France",
-      "villes": "",
-      "lieu": "Paris (75)",
+      "villes": "Paris",
+      "lieu": "Paris (75) · Paris",
       "lat": 48.8939,
       "lon": 2.32185,
       "boosteuses": [
@@ -558,8 +558,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "Pamiers",
-      "lieu": "Ariège (09) · Pamiers",
+      "villes": "",
+      "lieu": "Ariège (09)",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
