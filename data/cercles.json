@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-30T15:01:53.940Z",
+  "genere_le": "2026-12-30T16:01:09.001Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -558,8 +558,8 @@
       "dep": "09",
       "depNom": "Ariège",
       "region": "Occitanie",
-      "villes": "",
-      "lieu": "Ariège (09)",
+      "villes": "Pamiers",
+      "lieu": "Ariège (09) · Pamiers",
       "lat": 43.11356,
       "lon": 1.61253,
       "boosteuses": [
