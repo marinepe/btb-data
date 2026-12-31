@@ -1,17 +1,17 @@
 {
-  "genere_le": "2026-12-31T05:01:00.906Z",
+  "genere_le": "2026-12-31T11:01:02.022Z",
   "semaine": {
-    "publications": 1,
+    "publications": 0,
     "commentaires": 1,
-    "membres_actives": 2,
-    "reactions": 8,
+    "membres_actives": 1,
+    "reactions": 0,
     "espaces_actifs": [
       "Vie du réseau"
     ]
   },
   "mois": {
     "publications": 27,
-    "commentaires": 47,
+    "commentaires": 46,
     "membres_actives": 32,
     "reactions": 97,
     "espaces_actifs": [
