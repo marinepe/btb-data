@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-31T14:02:02.114Z",
+  "genere_le": "2026-12-31T15:00:42.730Z",
   "cercles": [
     {
       "nom": "Grenoble",
@@ -586,6 +586,23 @@
       "recherches": []
     },
     {
+      "nom": "Toulouse",
+      "court": "Toulouse",
+      "titre": "Cercle de Toulouse",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "31",
+      "depNom": "Haute-Garonne",
+      "region": "Occitanie",
+      "villes": "Toulouse",
+      "lieu": "Haute-Garonne (31) · Toulouse",
+      "lat": 43.60579,
+      "lon": 1.44863,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
       "nom": "Ancenis",
       "court": "Ancenis",
       "titre": "Cercle d'Ancenis",
@@ -594,8 +611,8 @@
       "dep": "44",
       "depNom": "Loire-Atlantique",
       "region": "Pays de la Loire",
-      "villes": "",
-      "lieu": "Loire-Atlantique (44)",
+      "villes": "Ancenis-Saint-Géréon",
+      "lieu": "Loire-Atlantique (44) · Ancenis-Saint-Géréon",
       "lat": 47.37208,
       "lon": -1.17891,
       "boosteuses": [
@@ -652,6 +669,25 @@
       "lat": 47.21811,
       "lon": -1.55302,
       "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Marseille",
+      "court": "Marseille",
+      "titre": "Cercle de Marseille",
+      "format": "presentiel",
+      "statut": "lancement",
+      "dep": "13",
+      "depNom": "Bouches-du-Rhône",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "villes": "Marseille",
+      "lieu": "Bouches-du-Rhône (13) · Marseille",
+      "lat": 43.29337,
+      "lon": 5.37133,
+      "boosteuses": [
+        "Mireille"
+      ],
       "metiers": [],
       "recherches": []
     },
