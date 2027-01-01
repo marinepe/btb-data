@@ -1,13 +1,11 @@
 {
-  "genere_le": "2027-01-01T05:01:02.772Z",
+  "genere_le": "2027-01-01T11:01:01.268Z",
   "semaine": {
     "publications": 0,
-    "commentaires": 1,
-    "membres_actives": 1,
+    "commentaires": 0,
+    "membres_actives": 0,
     "reactions": 0,
-    "espaces_actifs": [
-      "Vie du réseau"
-    ]
+    "espaces_actifs": []
   },
   "mois": {
     "publications": 25,
@@ -20,8 +18,8 @@
       "Rencontres"
     ]
   },
-  "membres_total": 654,
-  "contacts_total": 654,
+  "membres_total": 655,
+  "contacts_total": 655,
   "publications_total": 424,
   "commentaires_total": 973,
   "evenements_a_venir_30j": 34
