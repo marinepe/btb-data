@@ -1,6 +1,23 @@
 {
-  "genere_le": "2027-01-01T22:01:50.565Z",
+  "genere_le": "2027-01-01T23:00:26.813Z",
   "cercles": [
+    {
+      "nom": "Grenoble",
+      "court": "Grenoble",
+      "titre": "Cercle de Grenoble",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "38",
+      "depNom": "Isère",
+      "region": "Auvergne-Rhône-Alpes",
+      "villes": "Grenoble",
+      "lieu": "Isère (38) · Grenoble",
+      "lat": 45.19397,
+      "lon": 5.73206,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
     {
       "nom": "Lyon",
       "court": "Lyon",
@@ -95,8 +112,8 @@
       "dep": "29",
       "depNom": "Finistère",
       "region": "Bretagne",
-      "villes": "",
-      "lieu": "Finistère (29)",
+      "villes": "Quimper",
+      "lieu": "Finistère (29) · Quimper",
       "lat": 47.99471,
       "lon": -4.10792,
       "boosteuses": [
@@ -459,8 +476,8 @@
       "dep": "47",
       "depNom": "Lot-et-Garonne",
       "region": "Nouvelle-Aquitaine",
-      "villes": "",
-      "lieu": "Lot-et-Garonne (47)",
+      "villes": "Villeneuve-sur-Lot",
+      "lieu": "Lot-et-Garonne (47) · Villeneuve-sur-Lot",
       "lat": 44.40309,
       "lon": 0.70465,
       "boosteuses": [
@@ -634,6 +651,23 @@
       "lieu": "Mayenne (53) · Laval",
       "lat": 48.07337,
       "lon": -0.77288,
+      "boosteuses": [],
+      "metiers": [],
+      "recherches": []
+    },
+    {
+      "nom": "Nantes",
+      "court": "Nantes",
+      "titre": "Cercle de Nantes",
+      "format": "presentiel",
+      "statut": "devenir",
+      "dep": "44",
+      "depNom": "Loire-Atlantique",
+      "region": "Pays de la Loire",
+      "villes": "Nantes",
+      "lieu": "Loire-Atlantique (44) · Nantes",
+      "lat": 47.21811,
+      "lon": -1.55302,
       "boosteuses": [],
       "metiers": [],
       "recherches": []
